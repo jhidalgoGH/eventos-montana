@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:35:40.311Z",
+  "updatedAt": "2026-11-28T22:52:49.499Z",
   "events": [
     {
       "name": "Backyard Ultra La Costa",
@@ -149,6 +149,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Trail Canarias Running",
+      "type": "carrera",
+      "startDate": "2026-11-29T07:00:00",
+      "endDate": null,
+      "locationName": null,
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/16194/library/root/927a5916-9029-4b57-b2e8-e972d958c2db.png",
+      "url": "https://web.rockthesport.com/es/event/trail-canarias-running",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Ayacucho Trail 2026",
