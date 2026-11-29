@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:35:31.400Z",
+  "updatedAt": "2026-11-29T23:13:56.663Z",
   "events": [
     {
       "name": "TRAILSERIES LES ERMITES - ULLDEMOLINS",
@@ -801,6 +801,17 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "Trail Running Río Claro 2027",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "locationName": "Río Claro, Río Claro, Talca, Región del Maule, Chile",
+      "image": "https://www.corredorpromedio.com/wp-content/uploads/2026/11/tr_rio_claro.jpg",
+      "url": "https://www.corredorpromedio.com/evento/trail-running-rio-claro/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
       "name": "XIII CxM Alhaurín de la Torre La Conquista del Paraíso 2027",
       "startDate": "2027-01-10T00:00:00.000Z",
       "endDate": "2027-01-10T00:00:00.000Z",
@@ -1244,6 +1255,17 @@
       "url": "https://itra.run/Races/RaceDetails/TAUT.TERRAS.DO.ANCIAO.ULTRA.TRAIL.500K....The.Ancient.Quest/2027/119016",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "III Trail Montes de Málaga 2027",
+      "startDate": "2027-02-14T00:00:00.000Z",
+      "endDate": "2027-02-14T00:00:00.000Z",
+      "locationName": "Parque Natural Montes de Málaga, Málaga, Andalucía, ES",
+      "image": "https://images.unsplash.com/photo-1696964904681-7ae16f82ceef?auto=format&fit=crop&w=1600&q=80",
+      "url": "https://www.vemaxsport.com/eventos/iii-trail-montes-de-malaga-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "XVII Gegant de Pedra, Ondara, 9e. Circuit Trail Marina 26/27",
@@ -1976,6 +1998,17 @@
       "url": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Tenerife Bluetrail by UTMB® 2027: carreras de trail por Tenerife",
+      "startDate": "2027-04-08T20:30:00+01:00",
+      "endDate": "2027-04-08T22:00:00+01:00",
+      "locationName": "Multiple start locations across Tenerife; principal finish area in Puerto de la Cruz, Puerto de la Cruz, Tenerife, ES",
+      "image": "https://www.teneriffa-news.com/media/t/termine-veranstaltungen-kalender-teneriffa-kanaren-1200x1200-cropped.jpg",
+      "url": "https://www.teneriffa-news.com/es/agenda/agenda-tenerife/tenerife-bluetrail-utmb-2027-carreras",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Tenerife Bluetrail by UTMB 2027",
