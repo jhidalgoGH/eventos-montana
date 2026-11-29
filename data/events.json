@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:23:37.687Z",
+  "updatedAt": "2026-11-29T17:35:31.400Z",
   "events": [
     {
       "name": "TRAILSERIES LES ERMITES - ULLDEMOLINS",
@@ -1278,6 +1278,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/37956fa0-75a8-4238-8020-40fc3ccd8174_custom1.png",
       "url": "https://web.rockthesport.com/es/event/2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "IX Trail “XIO LLUTXENT”",
+      "type": "carrera",
+      "startDate": "2027-02-14T09:15:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/5cc21759-8228-4761-a709-28454be72daa_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ix-trail-xio-llutxent",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
