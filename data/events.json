@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:54:43.044Z",
+  "updatedAt": "2026-11-30T17:07:03.185Z",
   "events": [
     {
       "source": "agenda",
@@ -1118,6 +1118,18 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "1a Prova Copa Marxa Nòrdica FEMECV 2027, Algorfa",
+      "type": "carrera",
+      "startDate": "2027-02-07T10:00:00",
+      "endDate": null,
+      "locationName": "Alicante/Alacant",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/956cc05f-7e2e-4179-a3c7-cae9b0ce603c_custom1.png",
+      "url": "https://web.rockthesport.com/es/event/1a-prova-copa-marxa-nordica-femecv-2027-algorfa",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Copa de MN FEMECV 2027",
       "type": "carrera",
       "startDate": "2027-02-13T10:00:00",
@@ -1172,6 +1184,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/0ee57110-1c12-4d92-a32a-da143d6f623a.jpeg",
       "url": "https://web.rockthesport.com/es/event/v-trail-sastago",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XI CARREIRA POR MONTAÑA A CAMELIA 2027",
+      "type": "carrera",
+      "startDate": "2027-02-14T08:45:00",
+      "endDate": null,
+      "locationName": "Coruña (A)",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/3d25aab2-5161-41e3-8140-8442d9fedef1_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/xi-carreira-por-montana-a-camelia-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1634,6 +1658,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XIV Carrera de la Mola, Novelda",
+      "type": "carrera",
+      "startDate": "2027-03-07T09:00:00",
+      "endDate": null,
+      "locationName": "Alicante/Alacant",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/f4449004-fd4d-4c0f-8e48-bf1e9d79fbce_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/xiv-carrera-de-la-mola-novelda",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail Fuentealta Vilaflor 2027",
       "type": "carrera",
       "startDate": "2027-03-12T17:00:00",
@@ -1737,6 +1773,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2971/library/root/0a55691e-a5c6-438a-962a-cc0c6ac43688.jpg",
       "url": "https://web.rockthesport.com/es/event/v-grazalema-trail-nature",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "JURRAMENDI TRESSESSENTA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-20T08:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/jurramendi-tressessenta-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1940,6 +1988,18 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "Trencacims Paüls 2027",
+      "type": "carrera",
+      "startDate": "2027-04-10T06:00:00",
+      "endDate": null,
+      "locationName": "Tarragona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/3014/library/root/426a1b73-2d1d-4cc7-a570-a675ac6ceb36.jpg",
+      "url": "https://web.rockthesport.com/es/event/trencacims-pauls-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail Malalcahuello by Corralco",
       "startDate": "2027-04-10T08:00:00Z",
       "endDate": null,
@@ -1972,6 +2032,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "PERIMETRAIL RETT SERRA VERNISSA 2027, LLiga de Muntanya València Sud, 26/27",
+      "type": "carrera",
+      "startDate": "2027-04-11T08:30:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/c42594a1-351e-4834-970a-5fdc03c95adc_custom1.jpg",
+      "url": "https://web.rockthesport.com/es/event/perimetrail-rett-serra-vernissa-2027-lliga-de-muntanya-valencia-sud-2627",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Camí Bandolers, Senija, CTM 26/27",
@@ -2318,7 +2390,7 @@
       "endDate": null,
       "locationName": "Gipuzkoa",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/f8f44c34-24ab-4e87-b696-fb6a7e0eaa19.jpeg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/b9730ae1-560c-4e27-a245-c7dd34dfbbb2.jpeg",
       "url": "https://web.rockthesport.com/es/event/zazpibide-trail-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
