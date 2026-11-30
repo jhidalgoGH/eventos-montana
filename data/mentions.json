@@ -1,6 +1,13 @@
 {
   "mentions": [
     {
+      "title": "Campeonatos de Canarias en Edad Escolar: 400 jóvenes en Gran Tarajal",
+      "url": "https://www.canariasenpleno.com/campeonatos-canarias-edad-escolar-gran-tarajal/",
+      "typeHint": "escalada",
+      "image": "https://www.canariasenpleno.com/wp-content/uploads/2026/11/campeonatos-canarias-edad-escolar-gran-tarajal-scaled.webp",
+      "date": "2026-11-30"
+    },
+    {
       "title": "Desafío Popocatépetl 2026: Segunda Fecha del Serial Desafío de Volcanes en el Estado de México",
       "url": "https://www.trespm.mx/deportes/desafio-popocatepetl-2026-segunda-fecha-del-serial-desafio-de-volcanes-en-el-estado-de-mexico",
       "typeHint": "travesia",
@@ -691,13 +698,6 @@
       "url": "https://tusdesafios.com/events/stgo10k-by-asics-fecha-1-2027",
       "typeHint": "travesia",
       "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTEvMjcvMTh4cnZvaXUxbV9TbWlsaW5nXzEwS19SdW5uZXJfaW5fUGFya19SYWNlXzFfLmpwZyJdLFsicCIsInRodW1iIiwiMTIwMHg2MzAjIl1d?sha=db0d7b1203fea654",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Belloy-Saint-Léonard - Trail Running (19.1 km) - OpenRunner",
-      "url": "https://www.openrunner.com/es/route-details/5953926-belloy-saint-leonard-19-082km",
-      "typeHint": "travesia",
-      "image": null,
       "date": "2026-11-29"
     }
   ]
