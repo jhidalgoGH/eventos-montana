@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:48:30.065Z",
+  "updatedAt": "2026-12-01T17:35:33.550Z",
   "events": [
     {
       "source": "agenda",
@@ -272,6 +272,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2893/library/root/3d7dd453-49c2-4062-8d93-3b704bcfd74d.jpeg",
       "url": "https://web.rockthesport.com/es/event/iv-trail-san-silvestre-tembleca-",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 09/12 al 12/12",
+      "type": "escalada",
+      "startDate": "2026-12-12T19:30:00",
+      "endDate": "2026-12-12T22:00:00",
+      "locationName": "Valladolid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
+      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-0912-al-1212",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -611,7 +623,7 @@
       "endDate": null,
       "locationName": "Tarragona",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/10839/library/root/d7564e97-b651-4e6b-b2c3-c5526527221c.png",
+      "image": null,
       "url": "https://web.rockthesport.com/es/event/sant-silvestre-les-borges-del-camp-2026",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -833,6 +845,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/a03e4b05-7bb9-4a7c-aaa3-917d45c71e27.jpeg",
       "url": "https://web.rockthesport.com/es/event/trail-terras-de-buron-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Curso Vertical Life Árbitros de escalada",
+      "type": "escalada",
+      "startDate": "2027-01-23T09:00:00",
+      "endDate": null,
+      "locationName": "Barcelona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/13943/library/root/41c205c9-0e38-4aa6-b364-1df19a6407a0.jpg",
+      "url": "https://web.rockthesport.com/es/event/curso-vertical-life-arbitros-de-escalada",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1101,7 +1125,7 @@
       "endDate": null,
       "locationName": "Coruña (A)",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/a3e4dffd-d884-4583-9729-122da40b74de_custom1.png",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/c59f3dcd-fc44-4714-a3b6-b2268206b695.png",
       "url": "https://web.rockthesport.com/es/event/x-trail-da-filloa-de-zas-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -1670,6 +1694,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "GALAR TRAIL 2.0. 2ª EDICIÓN",
+      "type": "carrera",
+      "startDate": "2027-03-07T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/9d3796c7-0b94-4a2f-8c3c-a4d812591d3a.jpg",
+      "url": "https://web.rockthesport.com/es/event/galar-trail-20-2-edicion",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail Fuentealta Vilaflor 2027",
       "type": "carrera",
       "startDate": "2027-03-12T17:00:00",
@@ -1678,6 +1714,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/543/library/root/5e69c267-f350-4ac6-ac7c-44c5bbafce40.jpg",
       "url": "https://web.rockthesport.com/es/event/trail-fuentealta-vilaflor-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XIV PERIMETRAL A BENISSA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-13T06:00:00",
+      "endDate": null,
+      "locationName": "Alicante/Alacant",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/5fff993f-070a-479a-8e85-6540967f2065.jpg",
+      "url": "https://web.rockthesport.com/es/event/xiv-perimetral-a-benissa-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1737,6 +1785,30 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/4b063fae-3f24-45ba-95eb-c2884a537485_custom1.jpeg",
       "url": "https://web.rockthesport.com/es/event/toxiza-gran-trail-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": " Campeonato de España Ind. y SSAA en Línea CxM XIII Abades Stones",
+      "type": "carrera",
+      "startDate": "2027-03-14T09:00:00",
+      "endDate": null,
+      "locationName": "Granada",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/13943/library/root/aeccd374-de32-42fd-91d6-70f64b315128.jpg",
+      "url": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "VI TRAIL LA REGALINA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-14T09:30:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/12899633-9201-479c-a3fa-5e4ec463d4f8.png",
+      "url": "https://web.rockthesport.com/es/event/vi-trail-la-regalina-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2580,6 +2652,18 @@
       "url": "https://itra.run/Races/RaceDetails/Picos.de.Europa.Travesera.Integral.Travesera.Integral.Picos.de.Europa/2027/120731",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Backyar ultra los verdaderos heroes",
+      "type": "carrera",
+      "startDate": "2027-06-12T09:00:00",
+      "endDate": null,
+      "locationName": null,
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14269/library/root/9103c951-11a6-409f-869a-42b7cd424415.jpg",
+      "url": "https://web.rockthesport.com/es/event/backyar-ultra-los-verdaderos-heroess",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "GARMIN MOUNTAIN FESTIVAL 2027",
