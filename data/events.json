@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:54:45.306Z",
+  "updatedAt": "2026-12-02T14:31:15.843Z",
   "events": [
     {
       "source": "agenda",
@@ -22,6 +22,17 @@
       "url": "https://itra.run/Races/RaceDetails/EPIC.Trail.Run.Azores.EPICX100Miles/2026/117916",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Travesía El Reto Olaya Inverso 2026",
+      "startDate": "2026-12-05T06:00:00-05:00",
+      "endDate": "2026-12-05T06:00:00-05:00",
+      "locationName": "Playa Cantolao, La Punta, Callao, Perú",
+      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/09/travesia-el-reto-olaya-inverso-2026.webp",
+      "url": "https://www.running4peru.com/eventos/travesia-reto-olaya-inverso/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "VI Imperial Tàrraco Trail - Tarragona 2026",
@@ -995,7 +1006,7 @@
     {
       "name": "Carrera por Montaña Arroyo de los Molinos 26 km",
       "startDate": "2027-02",
-      "endDate": null,
+      "endDate": "2027-02",
       "locationName": "Arroyomolinos, Cáceres, ES",
       "image": "https://www.dorsal.pro/api/og?title=Carrera+por+Monta%C3%B1a+Arroyo+de+los+Molinos+26+km+2027&amp;subtitle=Arroyomolinos+%C2%B7+26+km+%C2%B7+Dorsal+Pro",
       "url": "https://www.dorsal.pro/carreras/arroyomolinos/carrera-por-montana-arroyo-de-los-molinos-26-km",
@@ -2015,6 +2026,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XVIII OSAN CROSS MOUNTAIN",
+      "type": "carrera",
+      "startDate": "2027-04-04T09:30:00",
+      "endDate": null,
+      "locationName": "Huesca",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/46bbd375-0277-4fc8-b494-98e2b57837a0.jpg",
+      "url": "https://web.rockthesport.com/es/event/xviii-osan-cross-mountain",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Tenerife Bluetrail by UTMB® 2027: carreras de trail por Tenerife",
       "startDate": "2027-04-08T20:30:00+01:00",
       "endDate": "2027-04-08T22:00:00+01:00",
@@ -2301,6 +2324,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2055/custom/root/45d00d94-6f82-442c-aedc-d7052451c330_custom1.png",
       "url": "https://web.rockthesport.com/es/event/gr322-nafarroa-xtrem-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Pa amb tomàquet 2027",
+      "type": "carrera",
+      "startDate": "2027-04-25T08:00:00",
+      "endDate": null,
+      "locationName": "Girona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/4b6de4b3-2c3b-4b38-9bd4-c3af8cc25985.jpeg",
+      "url": "https://web.rockthesport.com/es/event/pa-amb-tomaquet-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
