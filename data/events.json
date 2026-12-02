@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:31:15.843Z",
+  "updatedAt": "2026-12-02T17:35:21.375Z",
   "events": [
     {
       "source": "agenda",
@@ -158,6 +158,17 @@
       "image": "https://urbanrace.io/wp-content/uploads/2026/07/event-4087.jpg",
       "url": "https://urbanrace.io/events/trail-run/spain/chiva/xi-carrera-por-montana-sierra-de-chiva/",
       "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
+      "startDate": "2026-12-11T00:00:00.000Z",
+      "endDate": "2026-12-11T00:00:00.000Z",
+      "locationName": "Parque Metropolitano Guangüiltagua, Quito, Pichincha, EC",
+      "image": "https://runningecuador.com/races/social_night_race_2026_quito.webp",
+      "url": "https://runningecuador.com/carreras/social_night_race_2026_trail_nocturno_5k_en_quito/",
+      "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
     },
