@@ -1,6 +1,13 @@
 {
   "mentions": [
     {
+      "title": "Carreras populares en O | Calendario 2026 - ClubRunning",
+      "url": "https://www.clubrunning.es/calendario.php?modalidad=&search=&provincia=&ciudad=O&page=8",
+      "typeHint": "carrera",
+      "image": "https://www.clubrunning.es/assets/images/og-image.png",
+      "date": "2026-12-03"
+    },
+    {
       "title": "Pasar del asfalto a la montaña exige ajustar el esfuerzo, fortalecer las piernas y aprender a ...",
       "url": "https://www.facebook.com/deporperu/posts/pasar-del-asfalto-a-la-monta%C3%B1a-exige-ajustar-el-esfuerzo-fortalecer-las-piernas-/1635198788652293/?locale=es_LA",
       "typeHint": "carrera",
@@ -691,13 +698,6 @@
       "url": "https://dbsport.press/campeonato-de-espana-absoluto-2026-resultados/",
       "typeHint": "escalada",
       "image": "https://dbsport.press/wp-content/uploads/2026/12/Cto-Espana-Absoluto.jpeg",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Fernando Enrique, capitán de Talleres de Escalada: Se sufre, pero estamos acostumbrados",
-      "url": "https://launion.com.ar/deportes/fernando-enrique-capitan-talleres-escalada-se-sufre-pero-estamos-acostumbrados-n5447998",
-      "typeHint": "escalada",
-      "image": "https://media.launion.com.ar/p/aebbdfd9304ba3b475a863161be6725b/adjuntos/379/imagenes/100/149/0100149280/1200x675/smart/fernando-enrique.jpg",
       "date": "2026-12-02"
     }
   ]
