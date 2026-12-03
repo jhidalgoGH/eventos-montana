@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:54:40.131Z",
+  "updatedAt": "2026-12-03T17:35:57.500Z",
   "events": [
     {
       "source": "agenda",
@@ -930,6 +930,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "ETXERA TRAIL 2027",
+      "type": "carrera",
+      "startDate": "2027-01-30T08:00:00",
+      "endDate": null,
+      "locationName": "Bizkaia",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/11305/library/root/2c94e35e-5130-4ec7-8768-548019fa6bc4.jpg",
+      "url": "https://web.rockthesport.com/es/event/etxera-trail-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "11ª VMLL Volta Muntanya de Llaurí LMVS. 26/27",
       "type": "carrera",
       "startDate": "2027-01-30T09:30:00",
@@ -1269,6 +1281,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "3a Prova de Lliga CxM FEMECV + Carrera de la Dona 2027 , La Vall D'Uixó",
+      "type": "carrera",
+      "startDate": "2027-02-14T09:00:00",
+      "endDate": null,
+      "locationName": "Castellón/Castelló",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/059712d7-10f1-44b1-9d2a-c697d05dd4b7.png",
+      "url": "https://web.rockthesport.com/es/event/3a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "IX Trail “XIO LLUTXENT”",
       "type": "carrera",
       "startDate": "2027-02-14T09:15:00",
@@ -1562,6 +1586,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/059712d7-10f1-44b1-9d2a-c697d05dd4b7.png",
       "url": "https://web.rockthesport.com/es/event/3a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Trail Marines Vell 2027",
+      "type": "carrera",
+      "startDate": "2027-02-28T09:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/a6985efb-ab8b-4f63-b762-bcf4cd823804_custom1.jpg",
+      "url": "https://web.rockthesport.com/es/event/trail-marines-vell-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2302,6 +2338,17 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "Camovi - Carrera de Montaña Montes de Viveiro",
+      "startDate": "2027-04-21",
+      "endDate": "2027-04-21",
+      "locationName": "Lugo, ES",
+      "image": "https://app.guiamaraton.com/icons/icon-512.png",
+      "url": "https://app.guiamaraton.com/carrera/camovi-carrera-de-montana-montes-de-viveiro-2027",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
       "name": "MIUT® - Madeira Island Ultra-Trail® 2027",
       "startDate": "2027-04-24T00:00:00.0000000",
       "endDate": "2027-04-25T14:00:00.0000000",
@@ -2381,6 +2428,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/543/custom/root/20c37e9e-f125-46c4-a78b-a3987e258053_custom1.jpg",
       "url": "https://web.rockthesport.com/es/event/trail-almendros-y-volcanes-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XXII. Aloñako Igoera 2027",
+      "type": "carrera",
+      "startDate": "2027-04-25T09:30:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/dfd2886f-007c-42b2-a2bf-174354ed1cc7.png",
+      "url": "https://web.rockthesport.com/es/event/alonako-igoera-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2591,6 +2650,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/168b0237-a43f-44d7-acab-fa745024094f_custom1.png",
       "url": "https://web.rockthesport.com/es/event/campionat-autonomic-de-quilometre-vertical-femecv-2027-benissa",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "IV. 7 Pago Mendi Laskerketa",
+      "type": "carrera",
+      "startDate": "2027-05-22T09:30:00",
+      "endDate": null,
+      "locationName": "Bizkaia",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/iv-7-pago-mendi-laskerketa",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
