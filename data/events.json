@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:35:21.375Z",
+  "updatedAt": "2026-12-03T05:15:52.335Z",
   "events": [
     {
       "source": "agenda",
@@ -162,6 +162,17 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "Independencia Trail Fest 2026",
+      "startDate": "2026-12-09T08:00:00-05:00",
+      "endDate": "2026-12-09T08:00:00-05:00",
+      "locationName": "Losa Deportiva Virgen del Carmen, Independencia, Lima, Perú",
+      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/12/independencia-trail-fest-2026.webp",
+      "url": "https://www.running4peru.com/eventos/independencia-trail-fest/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
       "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
       "startDate": "2026-12-11T00:00:00.000Z",
       "endDate": "2026-12-11T00:00:00.000Z",
@@ -292,7 +303,7 @@
       "endDate": null,
       "locationName": "Madrid",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2893/library/root/3d7dd453-49c2-4062-8d93-3b704bcfd74d.jpeg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2893/library/root/79491333-8345-4011-907b-c92cd0a377c3.jpeg",
       "url": "https://web.rockthesport.com/es/event/iv-trail-san-silvestre-tembleca-",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -1953,6 +1964,17 @@
       "url": "https://web.rockthesport.com/es/event/xxii-subida-al-picu-pienzu-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "OxaTrail 2027",
+      "startDate": "2027-03-26T00:00:00-05:00",
+      "endDate": "2027-03-26T23:59:59-05:00",
+      "locationName": "Rancho Anibal Ruffner, Oxapampa, Pasco",
+      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/06/carrera-oxatrail-2027.webp",
+      "url": "https://www.running4peru.com/eventos/carrera-oxatrail/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "UNICAJA ULTRA SIERRA NEVADA 2027",
