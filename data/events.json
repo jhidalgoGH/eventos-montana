@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:05:14.463Z",
+  "updatedAt": "2026-12-04T17:35:53.185Z",
   "events": [
     {
       "source": "agenda",
@@ -663,7 +663,7 @@
     {
       "name": "SANT SILVESTRE LES BORGES DEL CAMP 2026",
       "type": "carrera",
-      "startDate": "2026-12-27T12:00:00",
+      "startDate": "2026-12-27T11:00:00",
       "endDate": null,
       "locationName": "Tarragona",
       "country": "España",
@@ -1739,6 +1739,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "TRAIL SIERRA PARTARA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-06T09:00:00",
+      "endDate": null,
+      "locationName": "Huesca",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/705a817e-34b1-4b68-bc1c-d80b5f701dbf.jpg",
+      "url": "https://web.rockthesport.com/es/event/trail-sierra-partara-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "IberiKa Trail Mataelpino 2027",
       "startDate": "2027-03-06T10:00:00+01:00",
       "endDate": "2027-03-06T14:00:00+01:00",
@@ -1901,6 +1913,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/62ce5657-4f7d-4eae-9eac-603ea571f49a_custom1.png",
       "url": "https://web.rockthesport.com/es/event/2a-prova-copa-marxa-nordica-femecv-2027-rotova",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XV MIMAMUCA,  Carrícola 2027",
+      "type": "carrera",
+      "startDate": "2027-03-14T10:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/21a11c00-dd49-4cc0-b180-61f6db47cf8a.png",
+      "url": "https://web.rockthesport.com/es/event/xv-mimamuca-carricola-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2245,6 +2269,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "TRAIL DEL CÉRVOL - CURSA SOLIDÀRIA 2027",
+      "type": "carrera",
+      "startDate": "2027-04-11T09:00:00",
+      "endDate": null,
+      "locationName": "Barcelona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/9659/library/root/c2978f5b-0a60-4c73-8962-d5663e441b1d.png",
+      "url": "https://web.rockthesport.com/es/event/trail-del-cervol-cursa-solidaria-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Costa Brava Stage Run 2027",
       "type": "carrera",
       "startDate": "2027-04-16T10:30:00",
@@ -2425,7 +2461,7 @@
       "endDate": null,
       "locationName": "Girona",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/4b6de4b3-2c3b-4b38-9bd4-c3af8cc25985.jpeg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/8adaea12-894d-4755-a4a7-00fd32774ffe.jpeg",
       "url": "https://web.rockthesport.com/es/event/pa-amb-tomaquet-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -2964,6 +3000,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/e850ae80-be59-476b-b4e1-b38f8c8ac1bb.png",
       "url": "https://web.rockthesport.com/es/event/montlude-skyrace-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Pyrenees Stage Run 2027",
+      "type": "carrera",
+      "startDate": "2027-08-28T08:00:00",
+      "endDate": null,
+      "locationName": "Girona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10701/library/root/c726b5a0-e0f7-4362-8b84-461124b417b7.jpg",
+      "url": "https://web.rockthesport.com/es/event/pyrenees-stage-run-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
