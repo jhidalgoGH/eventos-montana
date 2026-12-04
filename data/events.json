@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:35:53.185Z",
+  "updatedAt": "2026-12-04T23:59:55.213Z",
   "events": [
     {
       "source": "agenda",
@@ -1762,6 +1762,18 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "VIII Avenc Trail Quatretonda.",
+      "type": "carrera",
+      "startDate": "2027-03-07T07:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/facf4a32-8dc2-4474-a925-7dd5aeac1dde_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/viii-avenc-trail-quatretonda",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "C.T.T. TRAIL - 2027",
       "type": "carrera",
       "startDate": "2027-03-07T09:00:00",
@@ -2665,6 +2677,18 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "IX ULTRATRAIL VALLE VIÓ 2027",
+      "type": "carrera",
+      "startDate": "2027-05-15T07:00:00",
+      "endDate": null,
+      "locationName": "Huesca",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/531fbeb7-8542-4b3b-80b4-1302377daa6d.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ix-ultratrail-valle-vio-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "II Vertical Hermano Pedro",
       "type": "carrera",
       "startDate": "2027-05-15T09:00:00",
@@ -3010,7 +3034,7 @@
       "endDate": null,
       "locationName": "Girona",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/10701/library/root/c726b5a0-e0f7-4362-8b84-461124b417b7.jpg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10701/custom/root/c91f4f4d-b9d8-4b81-97e9-a64ff03a2a78_custom1.jpeg",
       "url": "https://web.rockthesport.com/es/event/pyrenees-stage-run-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
