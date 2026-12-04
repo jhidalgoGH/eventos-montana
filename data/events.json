@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:55:31.040Z",
+  "updatedAt": "2026-12-04T05:54:38.796Z",
   "events": [
     {
       "source": "agenda",
@@ -330,6 +330,17 @@
       "url": "http://www.cdpadelante.es/",
       "source": "fam",
       "sourceName": "FAM (andadas populares)"
+    },
+    {
+      "name": "CxM Óscar Giménez Barrios",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "locationName": "Melilla, ES",
+      "image": "https://runrun.fr/img/homepage_2boysrunning.jpg",
+      "url": "https://runrun.fr/es/runs/cxm-oscar-gimenez-barrios-2026",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "XI Modúver trail, Xeresa, LMVS. 26/27",
