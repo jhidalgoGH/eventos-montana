@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-04T23:59:55.213Z",
+  "updatedAt": "2026-12-05T05:54:44.488Z",
   "events": [
-    {
-      "source": "agenda",
-      "sourceName": "Agenda verificada",
-      "country": "España",
-      "name": "BBK Mendi Film Bilbao Bizkaia (19ª edición)",
-      "type": "festival",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-13",
-      "locationName": "Bilbao, Bizkaia",
-      "url": "https://mendifilmfestival.com/es/"
-    },
-    {
-      "name": "EPIC Trail Run Azores",
-      "type": "carrera",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-05",
-      "locationName": "Goreana",
-      "country": "Portugal",
-      "url": "https://itra.run/Races/RaceDetails/EPIC.Trail.Run.Azores.EPICX100Miles/2026/117916",
-      "source": "itra",
-      "sourceName": "ITRA"
-    },
     {
       "name": "Travesía El Reto Olaya Inverso 2026",
       "startDate": "2026-12-05T06:00:00-05:00",
