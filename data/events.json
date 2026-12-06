@@ -1,64 +1,6 @@
 {
-  "updatedAt": "2026-12-05T23:20:20.633Z",
+  "updatedAt": "2026-12-06T05:54:43.939Z",
   "events": [
-    {
-      "name": "Travesía El Reto Olaya Inverso 2026",
-      "startDate": "2026-12-05T06:00:00-05:00",
-      "endDate": "2026-12-05T06:00:00-05:00",
-      "locationName": "Playa Cantolao, La Punta, Callao, Perú",
-      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/09/travesia-el-reto-olaya-inverso-2026.webp",
-      "url": "https://www.running4peru.com/eventos/travesia-reto-olaya-inverso/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "VI Imperial Tàrraco Trail - Tarragona 2026",
-      "type": "carrera",
-      "startDate": "2026-12-05T08:30:00",
-      "endDate": null,
-      "locationName": "Tarragona",
-      "country": "España",
-      "image": "https://rockthesportv2.blob.core.windows.net/manager/9617/library/root/2dcb39f0-e8fe-481e-89bd-15b99b2a9e5b.png",
-      "url": "https://web.rockthesport.com/es/event/vi-imperial-tarraco-trail-tarragona-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "Cross Country Alto Biobío 2026: carrera de trail running con inscripciones gratuitas",
-      "startDate": "2026-12-05T08:30:00-03:00",
-      "endDate": "2026-12-05T09:00:00-03:00",
-      "locationName": "Plaza Museo Municipal de Alto Biobío, Alto Biobío, Biobío, Chile, Biobío, CL",
-      "image": "https://pub-35209e5abe8d49a892be9e6a62220129.r2.dev/eventos/4802.jpg",
-      "url": "https://www.panoramaslosangeles.cl/eventos/cross-country-alto-biobio-2026-carrera-de-trail-running-con-inscripciones-gratui-2026-12-05",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "III Trail Nocturno Cabeço D'Or, Busot",
-      "type": "carrera",
-      "startDate": "2026-12-05T17:00:00",
-      "endDate": null,
-      "locationName": "Alicante/Alacant",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/49d977a7-7e21-4f3f-9343-0c5d1ea7d5fb_custom1.jpeg",
-      "url": "https://web.rockthesport.com/es/event/iii-trail-nocturno-cabeco-dor-busot",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 30/11 al 05/12",
-      "type": "escalada",
-      "startDate": "2026-12-05T19:30:00",
-      "endDate": "2026-12-05T22:00:00",
-      "locationName": "Valladolid",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
-      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-3011-al-0512",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
     {
       "name": "Q Trail Esquel",
       "startDate": "2026-12-06",
@@ -726,6 +668,17 @@
       "image": "https://www.corredorpromedio.com/wp-content/uploads/2026/11/tr_rio_claro.jpg",
       "url": "https://www.corredorpromedio.com/evento/trail-running-rio-claro/",
       "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Carrera por montaña Trail La Conquista del Paraíso",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "locationName": "Pabellón El Limón, Alhaurín de la Torre, Málaga, España",
+      "image": "https://www.hoymalaga.app/images/planes/d0b647d82864ad0a96d72a6a2d4056370f030a8c5b5518041301c5e2156ed31a/c949aac5d135891dd8f2a2169706eeb5f854cd517f04893fd2a7c4660db03cfc/960x540/jpg/",
+      "url": "https://www.hoymalaga.app/planes/carrera-por-montana-trail-la-conquista-del-paraiso-pabellon-el-limon-alhaurin-de-la-torre/",
+      "type": "carrera",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
     },
