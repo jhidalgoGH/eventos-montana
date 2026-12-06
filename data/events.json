@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:35:53.877Z",
+  "updatedAt": "2026-12-06T23:29:18.647Z",
   "events": [
     {
       "name": "Q Trail Esquel",
@@ -2151,6 +2151,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "TRAIL DEL CÉRVOL - CURSA SOLIDÀRIA 2027",
+      "type": "carrera",
+      "startDate": "2027-04-10T09:00:00",
+      "endDate": null,
+      "locationName": "Barcelona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/9659/library/root/ce9ca588-1580-4b1a-9867-28adfcddfb90.jpg",
+      "url": "https://web.rockthesport.com/es/event/trail-del-cervol-cursa-solidaria-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "TRAIL DE LOS TORROLLONES 2027",
