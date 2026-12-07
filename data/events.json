@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:54:55.041Z",
+  "updatedAt": "2026-12-07T17:14:53.835Z",
   "events": [
     {
       "name": "XI Carrera por Montaña Sierra De Chiva",
@@ -437,6 +437,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/12333/library/root/d7067c0f-2e98-44d2-971f-cdc1a315c9e0.png",
       "url": "https://web.rockthesport.com/es/event/oso-trail-proaza",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "SAN SILVESTRE ORIENTADORA 2026",
+      "type": "otro",
+      "startDate": "2026-12-20T11:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/0e61c5ee-aacf-4bed-99c1-7497c073e8e4.jpeg",
+      "url": "https://web.rockthesport.com/es/event/san-silvestre-orientadora-2026",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1797,7 +1809,7 @@
       "endDate": null,
       "locationName": "Valencia/València",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/21a11c00-dd49-4cc0-b180-61f6db47cf8a.png",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/71bc2655-1be1-4f44-b472-54ec7ce99d0d_custom1.png",
       "url": "https://web.rockthesport.com/es/event/xv-mimamuca-carricola-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -2075,7 +2087,7 @@
       "name": "Trencacims Paüls 2027",
       "type": "carrera",
       "startDate": "2027-04-10T06:00:00",
-      "endDate": null,
+      "endDate": "2027-04-11T14:00:00",
       "locationName": "Tarragona",
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/3014/library/root/426a1b73-2d1d-4cc7-a570-a675ac6ceb36.jpg",
