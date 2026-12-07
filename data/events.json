@@ -1,75 +1,6 @@
 {
-  "updatedAt": "2026-12-06T23:29:18.647Z",
+  "updatedAt": "2026-12-07T05:54:55.041Z",
   "events": [
-    {
-      "name": "Q Trail Esquel",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "locationName": "Esquel, Chubut, Argentina",
-      "image": "https://s3.eu-central-1.amazonaws.com/cdn.running.life/map-image/country_70707794_argentina_meta.webp",
-      "url": "https://gotrail.run/en/event/q-trail-esquel",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "CAMPEONATO TRAIL RUNNING URUGUAY",
-      "startDate": "2026-12-06T00:00:00.000Z",
-      "endDate": "2026-12-06T00:00:00.000Z",
-      "locationName": "LAVALLEJA /MINAS, UY",
-      "image": "https://www.datocms-assets.com/18841/1732261928-trail-foret.jpg?fm=webp&amp;w=3280",
-      "url": "https://www.campus.coach/es/carreras/campeonato-trail-running-uruguay-6a757f94b5d4958be04f4383",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Marcona Wind Trail 2026",
-      "startDate": "2026-12-06T02:00:00-05:00",
-      "endDate": "2026-12-06T02:00:00-05:00",
-      "locationName": "San Juan de Marcona, Nasca, Ica, Perú",
-      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2025/12/marcona-wind-trail-2026.webp",
-      "url": "https://www.running4peru.com/eventos/marcona-wind-trail/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "XV Carrera por Montaña Sierra de Chiva.",
-      "type": "carrera",
-      "startDate": "2026-12-06T07:00:00",
-      "endDate": null,
-      "locationName": "Valencia/València",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/57c79b10-66cb-43cd-af28-0d2ce56d8931_custom1.jpeg",
-      "url": "https://web.rockthesport.com/es/event/xv-carrera-por-montana-sierra-de-chiva",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "IV TRAIL MINERO EL CALDERÍN",
-      "type": "carrera",
-      "startDate": "2026-12-06T10:00:00",
-      "endDate": null,
-      "locationName": "León",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/69c43d91-fc0d-4606-b289-98a1ee909626.jpeg",
-      "url": "https://web.rockthesport.com/es/event/iv-trail-minero-el-calderin",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "La Cizur-Gares 2026",
-      "type": "carrera",
-      "startDate": "2026-12-06T11:00:00",
-      "endDate": null,
-      "locationName": "Navarra",
-      "country": "España",
-      "url": "https://web.rockthesport.com/es/event/lacizurgares26",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2000/library/root/03c85994-a1f7-4877-90f6-997af739800c.jpg"
-    },
     {
       "name": "XI Carrera por Montaña Sierra De Chiva",
       "startDate": "2026-12-07",
@@ -2125,6 +2056,17 @@
       "locationName": "Cantamarca, Canta, Lima, Perú",
       "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/09/cantamarca-trail-2027.webp",
       "url": "https://www.running4peru.com/eventos/cantamarca-trail/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Trail des Glaisins",
+      "startDate": "2027-04-10T00:00:00.000Z",
+      "endDate": "2027-04-11T00:00:00.000Z",
+      "locationName": "Annecy-le-Vieux, FR",
+      "image": "https://media.campus-coach.com/race-events/cover/1227efc1-bf64-44cf-92a2-2e77044eac54.png",
+      "url": "https://www.campus.coach/es/carreras/trail-des-glaisins-6b13d8b2e633c40161059189",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
