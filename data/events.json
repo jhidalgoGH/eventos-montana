@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:35:30.992Z",
+  "updatedAt": "2026-12-08T05:44:31.391Z",
   "events": [
-    {
-      "name": "XI Carrera por Montaña Sierra De Chiva",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "locationName": "Chiva, Spain, Chiva, Spain",
-      "image": "https://urbanrace.io/wp-content/uploads/2026/07/event-4087.jpg",
-      "url": "https://urbanrace.io/events/trail-run/spain/chiva/xi-carrera-por-montana-sierra-de-chiva/",
-      "type": "carrera",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
     {
       "name": "Independencia Trail Fest 2026",
       "startDate": "2026-12-09T08:00:00-05:00",
@@ -2667,6 +2656,17 @@
       "url": "https://itra.run/Races/RaceDetails/44a.VOLTA.AL.TERME.DE.FONDEGUILLA.VOREJANT.EL.TERME/2027/120334",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Santiago Trail Race 2027",
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "locationName": "Santiago, Metropolitana, Santiago, Metropolitana, Chile",
+      "image": "https://cdn.tumeta.cl/images/events/6b17067d65b9bb8e8553b721/cover_v1.png",
+      "url": "https://tumeta.cl/events/santiago-trail-race-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "La Cabanera Skyrace 2027",
