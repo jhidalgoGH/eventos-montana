@@ -1,6 +1,13 @@
 {
   "mentions": [
     {
+      "title": "Miradores, puertos de montaña y saltos de agua del Valle Amblés (Ávila)",
+      "url": "https://valleambles.es/que-ver/miradores-y-puertos/",
+      "typeHint": "festival",
+      "image": "https://valleambles.es/fotos/miradores-y-puertos-1.jpg",
+      "date": "2026-12-08"
+    },
+    {
       "title": "Germán Ruiz sube al podio en San José del Valle y el Club Harman compite en la CxM Faraján",
       "url": "https://www.diarioronda.es/2026/12/07/deportes/german-ruiz-sube-al-podio-en-san-jose-del-valle-y-el-club-harman-compite-en-la-cxm-farajan",
       "typeHint": "carrera",
@@ -689,13 +696,6 @@
     {
       "title": "Gutiérrez, Cundinamarca, será sede de la primera Copa Mundial de Highline en Colombia",
       "url": "https://caracol.com.co/2026/12/06/gutierrez-cundinamarca-sera-sede-de-la-primera-copa-mundial-de-highline-en-colombia/?outputType=amp",
-      "typeHint": "travesia",
-      "image": "https://caracol.com.co/resizer/v2/II2UIXMMPNA6HKNFLOFFYLCS4E.jpeg?auth=87cc356bf82edce2a4eae5679e9b6aad77d33fbb129d60dd446f32bdf0da9675&amp;quality=70&amp;width=1200&amp;height=675&amp;smart=true",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Gutiérrez, Cundinamarca, será sede de la primera Copa Mundial de Highline en Colombia",
-      "url": "https://caracol.com.co/2026/12/06/gutierrez-cundinamarca-sera-sede-de-la-primera-copa-mundial-de-highline-en-colombia/",
       "typeHint": "travesia",
       "image": "https://caracol.com.co/resizer/v2/II2UIXMMPNA6HKNFLOFFYLCS4E.jpeg?auth=87cc356bf82edce2a4eae5679e9b6aad77d33fbb129d60dd446f32bdf0da9675&amp;quality=70&amp;width=1200&amp;height=675&amp;smart=true",
       "date": "2026-12-06"
