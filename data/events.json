@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:35:29.175Z",
+  "updatedAt": "2026-12-09T02:48:09.658Z",
   "events": [
     {
       "name": "Independencia Trail Fest 2026",
@@ -1764,6 +1764,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/13943/library/root/aeccd374-de32-42fd-91d6-70f64b315128.jpg",
       "url": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XI TRAIL SOLIDARIA EL PINO DE BINACED",
+      "type": "carrera",
+      "startDate": "2027-03-14T09:00:00",
+      "endDate": null,
+      "locationName": "Huesca",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/03ec9a1f-f46b-4b2b-a199-56cd7fbd1bda.png",
+      "url": "https://web.rockthesport.com/es/event/xi-trail-solidaria-el-pino-de-binaced",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
