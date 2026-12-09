@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:48:09.658Z",
+  "updatedAt": "2026-12-09T05:54:40.871Z",
   "events": [
     {
       "name": "Independencia Trail Fest 2026",
@@ -1320,6 +1320,17 @@
       "url": "https://web.rockthesport.com/es/event/cursa-hostrailric-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Dune Race Trail",
+      "startDate": "2027-02-21T09:00:00",
+      "endDate": null,
+      "locationName": "Rancho Kawel, Ritoque, Quintero., Ruta F-30-E Km 6.8 sector Mantagua, R. de Valparaiso, CL",
+      "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTIvMDgvNXM0MjNlMzJ0Z19kdW5lX3JhY2VfdHJhaWxfMjAyNy5qcGciXSxbInAiLCJ0aHVtYiIsIjEyMDB4NjMwIyJdXQ?sha=55196de84fb59dda",
+      "url": "https://tusdesafios.com/events/dune-race-trail-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "IX TRAIL URREA DE GAEN",
