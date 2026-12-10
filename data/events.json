@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:54:46.175Z",
+  "updatedAt": "2026-12-10T06:59:46.806Z",
   "events": [
     {
       "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
@@ -172,18 +172,6 @@
       "sourceName": "Google Alerts"
     },
     {
-      "name": "XI Modúver trail, Xeresa, LMVS. 26/27",
-      "type": "carrera",
-      "startDate": "2026-12-13T08:00:00",
-      "endDate": null,
-      "locationName": "Valencia/València",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/edddc5fa-e48e-4e9e-a150-fd9ca0667cd1_custom1.jpeg",
-      "url": "https://web.rockthesport.com/es/event/xi-moduvert-trail-xeresa-lmvs-2627",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
       "name": "16a CURSA TRAIL LA RIERA DE GAIÀ - 2026",
       "type": "carrera",
       "startDate": "2026-12-13T08:30:00",
@@ -204,6 +192,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/463f6349-c14b-4069-a153-52a4bdffd71d.jpeg",
       "url": "https://web.rockthesport.com/es/event/xvii-trail-castellnovo-2026",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XI Modúver trail, Xeresa, LMVS. 26/27",
+      "type": "carrera",
+      "startDate": "2026-12-13T09:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/edddc5fa-e48e-4e9e-a150-fd9ca0667cd1_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/xi-moduvert-trail-xeresa-lmvs-2627",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
