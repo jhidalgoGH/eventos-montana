@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:59:46.806Z",
+  "updatedAt": "2026-12-10T17:36:19.541Z",
   "events": [
     {
       "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
@@ -247,7 +247,7 @@
       "name": "ESKOLARTEKO 10. ESKALADA TOPAKETA 26",
       "type": "escalada",
       "startDate": "2026-12-13T09:30:00",
-      "endDate": null,
+      "endDate": "2026-12-13T13:30:00",
       "locationName": "Gipuzkoa",
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/624/custom/root/97b9f327-e3d2-4cbd-9b96-b6d854cf7e32_custom1.jpg",
@@ -348,6 +348,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 14/12 al 19/12",
+      "type": "escalada",
+      "startDate": "2026-12-19T19:30:00",
+      "endDate": "2026-12-19T22:00:00",
+      "locationName": "Valladolid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
+      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Cielo Nocturno - Trail Running",
@@ -1637,6 +1649,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "Trail Covatelles 2027, Oliva, LLiga de Muntanya València Sud, 26/27",
+      "type": "carrera",
+      "startDate": "2027-03-07T08:30:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/824016b5-7640-4408-9a8e-f725ee77b8b1_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/trail-covatelles-2027-oliva-lliga-de-muntanya-valencia-sud-2627",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "C.T.T. TRAIL - 2027",
       "type": "carrera",
       "startDate": "2027-03-07T09:00:00",
@@ -2165,6 +2189,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Trail Montgrí 2027",
+      "type": "carrera",
+      "startDate": "2027-04-11T08:00:00",
+      "endDate": null,
+      "locationName": "Girona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/7c94d490-8c92-4e95-9885-6cb688a3de6c.jpeg",
+      "url": "https://web.rockthesport.com/es/event/trail-montgri-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "PERIMETRAIL RETT SERRA VERNISSA 2027, LLiga de Muntanya València Sud, 26/27",
