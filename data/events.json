@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:36:26.486Z",
+  "updatedAt": "2026-12-11T22:07:13.533Z",
   "events": [
     {
       "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
@@ -617,17 +617,6 @@
       "sourceName": "Google Alerts"
     },
     {
-      "name": "Carrera por montaña Trail La Conquista del Paraíso",
-      "startDate": "2027-01-10",
-      "endDate": "2027-01-10",
-      "locationName": "Pabellón El Limón, Alhaurín de la Torre, Málaga, España",
-      "image": "https://www.hoymalaga.app/images/planes/d0b647d82864ad0a96d72a6a2d4056370f030a8c5b5518041301c5e2156ed31a/c949aac5d135891dd8f2a2169706eeb5f854cd517f04893fd2a7c4660db03cfc/960x540/jpg/",
-      "url": "https://www.hoymalaga.app/planes/carrera-por-montana-trail-la-conquista-del-paraiso-pabellon-el-limon-alhaurin-de-la-torre/",
-      "type": "carrera",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
       "name": "XIII CxM Alhaurín de la Torre La Conquista del Paraíso 2027",
       "startDate": "2027-01-10T00:00:00.000Z",
       "endDate": "2027-01-10T00:00:00.000Z",
@@ -661,6 +650,17 @@
       "url": "https://web.rockthesport.com/es/event/cursa-mar-i-murtra-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Carrera por Montaña 'Trail La Conquista del Paraíso'",
+      "startDate": "2027-01-10T09:00:00+01:00",
+      "endDate": "2027-01-10T09:00:00+01:00",
+      "locationName": "Polideportivo Municipal el Limón, Alhaurín de la Torre, Málaga, ES",
+      "image": "https://quehayhoy-media.nbg1.your-objectstorage.com/event-images/rehost/ea1b20e035e72daafe919e1a647ef10647aad8cf60865a4f61ee0601b11f33b6.webp",
+      "url": "https://www.quehayhoy.es/events/carrera-por-montana-trail-la-conquista-del-paraiso-2027-01",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Tenerguera Trail 2027 ",
@@ -2707,6 +2707,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "TRAIL VALLE DE LA FUEVA 2027",
+      "type": "carrera",
+      "startDate": "2027-05-22T09:00:00",
+      "endDate": null,
+      "locationName": "Huesca",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/c65e71cf-1f51-42b5-82b0-315122bc3be5.png",
+      "url": "https://web.rockthesport.com/es/event/trail-valle-de-la-fueva-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "IV. 7 Pago Mendi Laskerketa",
       "type": "carrera",
       "startDate": "2027-05-22T09:30:00",
@@ -2865,6 +2877,42 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/14269/library/root/9103c951-11a6-409f-869a-42b7cd424415.jpg",
       "url": "https://web.rockthesport.com/es/event/backyar-ultra-los-verdaderos-heroess",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "ARDIBIDEPIKUA BERTIKALA 2027",
+      "type": "carrera",
+      "startDate": "2027-06-12T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/c1783fa0-3aae-4727-af6e-7482037f2d27/library/root/0b585d5e-3a45-4c54-8b94-323dcd9410a2.jpg",
+      "url": "https://web.rockthesport.com/es/event/ardibidepikua-bertikala-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "CAMILLE EXTREME 2027",
+      "type": "carrera",
+      "startDate": "2027-06-13T08:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/c1783fa0-3aae-4727-af6e-7482037f2d27/library/root/ac82df2e-e119-4899-a360-bc7d068a7478.png",
+      "url": "https://web.rockthesport.com/es/event/camille-extreme-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "CANNELLE TRAIL 2027",
+      "type": "carrera",
+      "startDate": "2027-06-13T08:30:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/82/custom/root/31e5b16e-f42e-4d6f-a99b-74388c1fb8c1_custom1.jpg",
+      "url": "https://web.rockthesport.com/es/event/cannelle-trail-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
