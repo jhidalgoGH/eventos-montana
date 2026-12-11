@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:36:06.038Z",
+  "updatedAt": "2026-12-11T17:36:26.486Z",
   "events": [
     {
       "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
@@ -264,6 +264,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/15976/custom/root/772feb87-469c-43b3-9a4c-a156f618a41c_custom1.jpg",
       "url": "https://web.rockthesport.com/es/event/chimaque-trail-2026",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 14/12 al 18/12",
+      "type": "escalada",
+      "startDate": "2026-12-18T19:30:00",
+      "endDate": "2026-12-18T22:00:00",
+      "locationName": "Valladolid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
+      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1812,6 +1824,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/03ec9a1f-f46b-4b2b-a199-56cd7fbd1bda.png",
       "url": "https://web.rockthesport.com/es/event/xi-trail-solidaria-el-pino-de-binaced",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "V TRAIL VILLA DE LA SIDRA LES PRAERES 2027",
+      "type": "carrera",
+      "startDate": "2027-03-14T09:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/09b0b702-1f86-4c0e-823e-f6843ffa803a.png",
+      "url": "https://web.rockthesport.com/es/event/v-trail-villa-de-la-sidra-les-praeres-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
