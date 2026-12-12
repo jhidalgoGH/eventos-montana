@@ -1,29 +1,6 @@
 {
-  "updatedAt": "2026-12-11T22:07:13.533Z",
+  "updatedAt": "2026-12-12T05:54:48.056Z",
   "events": [
-    {
-      "name": "Social Night Race 2026 - Trail Nocturno 5K en Quito",
-      "startDate": "2026-12-11T00:00:00.000Z",
-      "endDate": "2026-12-11T00:00:00.000Z",
-      "locationName": "Parque Metropolitano Guangüiltagua, Quito, Pichincha, EC",
-      "image": "https://runningecuador.com/races/social_night_race_2026_quito.webp",
-      "url": "https://runningecuador.com/carreras/social_night_race_2026_trail_nocturno_5k_en_quito/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Encuentro Mujer y Montaña Montaña 2026",
-      "type": "otro",
-      "startDate": "2026-12-11T08:00:00",
-      "endDate": null,
-      "locationName": "Toledo",
-      "country": "España",
-      "image": null,
-      "url": "https://web.rockthesport.com/es/event/encuentro-mujer-y-montana-montana-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
     {
       "name": "IX Travesía de Resistencia MilSendas Alpujarra",
       "startDate": "2026-12-12",
