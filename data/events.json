@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:52:13.691Z",
+  "updatedAt": "2026-12-12T17:36:14.972Z",
   "events": [
     {
       "name": "IX Travesía de Resistencia MilSendas Alpujarra",
@@ -1982,6 +1982,18 @@
       "source": "rockthesport",
       "sourceName": "Rockthesport",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10635/library/root/8186c837-2d3d-4da9-90b3-e8b301a26b30.jpg"
+    },
+    {
+      "name": "XIV DESAFÍO CALAR DEL RÍO MUNDO 2027",
+      "type": "carrera",
+      "startDate": "2027-04-03T05:00:00",
+      "endDate": null,
+      "locationName": "Albacete",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/230f8387-6abb-418b-923d-e936fd9d8394.jpg",
+      "url": "https://web.rockthesport.com/es/event/xiv-desafio-calar-del-rio-mundo-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Entre Cortijos 2027",
