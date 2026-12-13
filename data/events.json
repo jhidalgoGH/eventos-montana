@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:56:31.341Z",
+  "updatedAt": "2026-12-13T17:35:31.561Z",
   "events": [
     {
       "name": "Caminata \"Ruta de la ermitas\"",
@@ -246,6 +246,17 @@
       "url": "https://itra.run/Races/RaceDetails/TRAILSERIES.COLLDEJOU.22K./2026/120317",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Trail Cross Curepto",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "locationName": "Los Olivos, Maule, Chile",
+      "image": "https://running.life/img/country-banner/running/chile_es_1200x630.webp",
+      "url": "https://running.life/es/carrera/trail-cross-curepto",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Tungurahua Trail Plus - Ruta de las Cascadas Gran Final",
@@ -1865,7 +1876,7 @@
       "endDate": null,
       "locationName": "Albacete",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/230f8387-6abb-418b-923d-e936fd9d8394.jpg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/c5c6ab3f-81d2-41bf-a01f-bd12bbb71bab_custom1.jpg",
       "url": "https://web.rockthesport.com/es/event/xiv-desafio-calar-del-rio-mundo-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
