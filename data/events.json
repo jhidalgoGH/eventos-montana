@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:35:31.561Z",
+  "updatedAt": "2026-12-13T20:03:45.097Z",
   "events": [
     {
       "name": "Caminata \"Ruta de la ermitas\"",
@@ -118,6 +118,17 @@
       "url": "https://web.rockthesport.com/es/event/chimaque-trail-2026",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Competición navideña de escalada en Navalafuente",
+      "startDate": "2026-12-18T18:00:00+01:00",
+      "endDate": null,
+      "locationName": "Polideportivo, Navalafuente, Navalafuente, Madrid, ES",
+      "image": "https://pueblus.com/api/og?title=Competici%C3%B3n%20navide%C3%B1a%20de%20escalada%20en%20Navalafuente&subtitle=Navalafuente",
+      "url": "https://pueblus.com/eventos/competicion-navidena-de-escalada-2026-navalafuente",
+      "type": "escalada",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 14/12 al 18/12",
@@ -2930,6 +2941,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "IV TRAIL VALLE DE QUIRÓS 2027",
+      "type": "carrera",
+      "startDate": "2027-07-31T06:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/5c464db1-ab5a-4895-a01a-67045379cb91.jpg",
+      "url": "https://web.rockthesport.com/es/event/iv-trail-valle-de-quiros-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "MONTLUDE SKYRACE 2027",
