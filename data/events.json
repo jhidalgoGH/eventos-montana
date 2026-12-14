@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:06:06.818Z",
+  "updatedAt": "2026-12-14T17:35:58.219Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -158,6 +158,17 @@
       "locationName": "Baños de Agua Santa, Tungurahua, EC",
       "image": "https://runningecuador.com/races/tungurahua_trail_plus_ruta_de_las_cascadas_gran_final.webp",
       "url": "https://runningecuador.com/carreras/tungurahua_trail_plus_ruta_de_las_cascadas_gran_final_2026/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "La Infernal Trail 2026",
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "endDate": "2026-12-20T00:00:00.000Z",
+      "locationName": "Atalaya de Ciudad Real (meta en la pista de atletismo), Ciudad Real, Castilla-La Mancha, ES",
+      "image": "https://zjpolagqlbstxhewwggi.supabase.co/storage/v1/object/public/eventos/cronicas/cmug4cppu001s04jpz6sfn9v6/pueblo-e7e02d63-b9d6-42fe-8e6b-4fc03620d71a.jpg",
+      "url": "https://www.vemaxsport.com/eventos/la-infernal-trail-2026",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
@@ -1704,6 +1715,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "Ibarrako VII. Mendi Martxa",
+      "type": "travesia",
+      "startDate": "2027-03-21T07:00:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/e44b9f8a-d8f8-4818-8e35-0eac7b8ba81f_custom3.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ibarrako-vii-mendi-martxa",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "VIII PEGO TRAIL, Pego, CTM 26/27",
       "type": "carrera",
       "startDate": "2027-03-21T08:30:00",
@@ -1783,6 +1806,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10423/custom/root/a36b01e5-7ba1-4a90-9b99-419f12418814_custom1.jpeg",
       "url": "https://web.rockthesport.com/es/event/entre-cortijos-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XI. Agoizko Mendi Lasterketa / Carrera de montaña de Aoiz",
+      "type": "carrera",
+      "startDate": "2027-04-03T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/xi-agoizko-mendi-lasterketa-carrera-de-montana-de-aoiz",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1943,6 +1978,17 @@
       "locationName": "Centro De Ski Corralco, Curacautín, R. De La Araucanía, CL",
       "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMDkvMjgvMXc5dHd1ajdzcl9UUkFJTF9tYWxhbGNhaHVlbGxvX2NvcnJhbGNvXzIwMjcuanBnIl1d?sha=342050224a0f94c2",
       "url": "https://tusdesafios.com/events/trail-malalcahuello-by-corralco-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Winter Trail Running Test & Meet & Greet",
+      "startDate": "2027-04-10T08:30",
+      "endDate": null,
+      "locationName": "Backdoor Snowboard | Ski | Bike | Running Shop, Grindelwald, CH",
+      "image": "https://media.myswitzerland.com/image/fetch/q_80,c_fill_pad,g_auto,b_auto,ar_1:1/https://d37dhr5745n0y2.cloudfront.net/6/09/de/609de9faa3743beeb2f4a2580201d2eaafa8d64c_966065188.jpg",
+      "url": "https://www.myswitzerland.com/es-es/descubrir-suiza/eventos/winter-trail-running-test-meet-greet/",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
@@ -2471,6 +2517,30 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/168b0237-a43f-44d7-acab-fa745024094f_custom1.png",
       "url": "https://web.rockthesport.com/es/event/campionat-autonomic-de-quilometre-vertical-femecv-2027-benissa",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XVII. Galdaramiño mendi lasterketa",
+      "type": "carrera",
+      "startDate": "2027-05-16T09:45:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/114c96ed-ad1c-4c2a-aebd-b86513999d28_custom1.jpg",
+      "url": "https://web.rockthesport.com/es/event/xvii-galdaramino-mendi-lasterketa",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Badostrail 2027",
+      "type": "carrera",
+      "startDate": "2027-05-22T08:30:00",
+      "endDate": "2027-05-22T14:00:00",
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/16102/library/root/cd2d2305-62ca-4376-ae58-da4e37641a95.jpg",
+      "url": "https://web.rockthesport.com/es/event/badostrail",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
