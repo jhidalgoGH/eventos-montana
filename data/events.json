@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:55:47.862Z",
+  "updatedAt": "2026-12-15T05:54:53.173Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -58,6 +58,17 @@
       "source": "rockthesport",
       "sourceName": "Rockthesport",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2105/library/root/7213c955-1461-449a-a8e3-d992823ec0c3.png"
+    },
+    {
+      "name": "Iberika Trail – San Silvestre Pedrezuela 2026",
+      "startDate": "2026-12-19T10:00:00+01:00",
+      "endDate": "2026-12-19T14:30:00+01:00",
+      "locationName": "Pedrezuela (Madrid)",
+      "image": "https://www.fororunners.es/wp-content/uploads/2026/09/fororunners-compartir-1200x630.jpg",
+      "url": "https://www.fororunners.es/event/iberika-trail-san-silvestre-pedrezuela-2026/",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Sansilbestrail NX 2026",
@@ -2638,6 +2649,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "TRAIL COSTA BRAVA 2027",
+      "type": "carrera",
+      "startDate": "2027-05-30T08:00:00",
+      "endDate": null,
+      "locationName": "Girona",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/trail-costa-brava-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "TRES TOSSALS ‐ GATA GORGOS, 9e. Circuit Trail Marina 26/27",
       "type": "carrera",
       "startDate": "2027-05-30T08:30:00",
@@ -2985,6 +3008,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/12314/library/root/054711b9-3645-4bee-b28a-4abf66f8ce1e.png",
       "url": "https://web.rockthesport.com/es/event/prades-epic-trail-costa-daurada-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "CMG 2027",
+      "type": "carrera",
+      "startDate": "2027-11-14T08:00:00",
+      "endDate": null,
+      "locationName": "Girona",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/1796808066",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     }
