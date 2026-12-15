@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:23:10.297Z",
+  "updatedAt": "2026-12-15T17:35:59.181Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -461,6 +461,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/9b117a40-e14a-4393-ad3d-064dd50dd8e6.jpg",
       "url": "https://web.rockthesport.com/es/event/castaneru-redes-trail-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "PREINSCRIPCIONES TRAVESERA-TRAVESERINA 2027",
+      "type": "carrera",
+      "startDate": "2027-01-14T19:30:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/695844c9-1d35-41c5-80ed-64106fea3731.png",
+      "url": "https://web.rockthesport.com/es/event/evento-preinscripciones-travesera-traveserina-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2987,6 +2999,17 @@
       "url": "https://web.rockthesport.com/es/event/campionat-autonomic-individual-i-per-clubs-femecv-2027-elx",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Cosacos Trail",
+      "startDate": "2027-10-23T08:30:00",
+      "endDate": null,
+      "locationName": "Península de Tumbes, Talcahuano, R. del Bío-Bío, CL",
+      "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTIvMTUvNDh3c3Vta3piM19jb3NhY29zX3RyYWlsXzIwMjcuanBnIl0sWyJwIiwidGh1bWIiLCIxMjAweDYzMCMiXV0?sha=fda12787e3568eb9",
+      "url": "https://tusdesafios.com/events/cosacos-trail-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Carrera por Montaña Corre con Nosotras 8 km",
