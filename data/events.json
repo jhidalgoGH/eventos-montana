@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:54:53.173Z",
+  "updatedAt": "2026-12-15T13:23:10.297Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -1827,7 +1827,7 @@
       "endDate": null,
       "locationName": "Navarra",
       "country": "España",
-      "image": null,
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/d4d4d916-a412-48a9-b187-fe0e776e0771_custom3.jpg",
       "url": "https://web.rockthesport.com/es/event/xi-agoizko-mendi-lasterketa-carrera-de-montana-de-aoiz",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -3020,6 +3020,30 @@
       "country": "España",
       "image": null,
       "url": "https://web.rockthesport.com/es/event/1796808066",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "EURAFRICA TRAIL GRAN SENDA DE MALAGA 2027",
+      "type": "carrera",
+      "startDate": "2027-11-29T17:30:00",
+      "endDate": null,
+      "locationName": "Málaga",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/b8d89745-8104-4d53-853f-a538c683e91c.png",
+      "url": "https://web.rockthesport.com/es/event/eurafrica-trail-gran-senda-de-malaga-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "EURAFRICA TRAIL CADIZ 2027",
+      "type": "carrera",
+      "startDate": "2027-11-30T09:00:00",
+      "endDate": null,
+      "locationName": "Cádiz",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/b8d89745-8104-4d53-853f-a538c683e91c.png",
+      "url": "https://web.rockthesport.com/es/event/eurafrica-trail-cadiz-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     }
