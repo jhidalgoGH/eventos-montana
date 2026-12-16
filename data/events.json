@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:35:09.167Z",
+  "updatedAt": "2026-12-16T23:29:16.736Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -579,6 +579,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10839/library/root/06e137f3-82df-4c6e-a840-7eaf29659c7d.png",
       "url": "https://web.rockthesport.com/es/event/trail-alforja-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "VI QUEDADA MATARRAÑA AUTÉNTICO",
+      "type": "carrera",
+      "startDate": "2027-01-24T10:00:00",
+      "endDate": null,
+      "locationName": "Zaragoza",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/ef41ea36-db9f-47a0-bab4-21a0d3c3311a.jpeg",
+      "url": "https://web.rockthesport.com/es/event/vi-quedada-matarrana-autentico",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
