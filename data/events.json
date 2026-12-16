@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:07:27.167Z",
+  "updatedAt": "2026-12-16T16:06:54.813Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -1113,6 +1113,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "I PRUEBA COPA DE ESPAÑA DE MARCHA NÓRDICA \"III GRAN PREMIO DE MARCHA NÓRDICA - CIUDAD DE LLERENA”\"",
+      "type": "travesia",
+      "startDate": "2027-02-20T16:00:00",
+      "endDate": "2027-02-20T20:00:00",
+      "locationName": "Badajoz",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/13943/library/root/323e137d-3369-4aa0-9f54-46f2659165b9.png",
+      "url": "https://web.rockthesport.com/es/event/i-prueba-copa-de-espana-de-marcha-nordica-iii-marcha-nordica-ciudad-de-llerena",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "C.T.T. TRAIL - 2027",
       "type": "carrera",
       "startDate": "2027-02-21T09:00:00",
@@ -1559,6 +1571,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XV PINSAPO TRAIL YUNQUERA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-13T08:30:00",
+      "endDate": "2027-03-13T16:00:00",
+      "locationName": "Málaga",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/16184/library/root/fb789677-83aa-45dc-868a-80c3e094d02a.png",
+      "url": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "LPA Trail 2027",
       "type": "carrera",
       "startDate": "2027-03-13T09:00:00",
@@ -1577,6 +1601,17 @@
       "locationName": "Luque (Córdoba), ",
       "image": "https://deportime.es/wp-content/uploads/2026/11/Cartel_0_SBT_2027.jpeg",
       "url": "https://deportime.es/events/x-subbetica-trail/",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "XIX CxM Fuera de Pista Sierra de San Pablo 2027",
+      "startDate": "2027-03-14T00:00:00.000Z",
+      "endDate": "2027-03-14T00:00:00.000Z",
+      "locationName": "Montellano (Sevilla), Andalucía, ES",
+      "image": "https://images.unsplash.com/photo-1696964904681-7ae16f82ceef?auto=format&fit=crop&w=1600&q=80",
+      "url": "https://www.vemaxsport.com/eventos/xix-cxm-fuera-de-pista-sierra-de-san-pablo-2027",
       "type": "carrera",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
@@ -1819,6 +1854,18 @@
       "source": "rockthesport",
       "sourceName": "Rockthesport",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10635/library/root/8186c837-2d3d-4da9-90b3-e8b301a26b30.jpg"
+    },
+    {
+      "name": "I TRAIL ENTREPINARES-TORRLABA DEL PINAR",
+      "type": "carrera",
+      "startDate": "2027-04-03T00:00:00",
+      "endDate": null,
+      "locationName": null,
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10386/library/root/4411161b-9598-4d06-9c97-a367a91cf5d6.jpeg",
+      "url": "https://web.rockthesport.com/es/event/i-trail-entrepinares-torrlaba-del-pinar",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "XIV DESAFÍO CALAR DEL RÍO MUNDO 2027",
