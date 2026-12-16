@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:22:51.392Z",
+  "updatedAt": "2026-12-16T05:54:37.990Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -949,7 +949,7 @@
       "name": "XI CARREIRA POR MONTAÑA A CAMELIA 2027",
       "type": "carrera",
       "startDate": "2027-02-14T08:45:00",
-      "endDate": "2027-02-14T00:00:00.000Z",
+      "endDate": null,
       "locationName": "Coruña (A)",
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/3d25aab2-5161-41e3-8140-8442d9fedef1_custom1.jpeg",
@@ -3011,6 +3011,17 @@
       "url": "https://web.rockthesport.com/es/event/campionat-autonomic-individual-i-per-clubs-femecv-2027-elx",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Desafío Trail Viña Carmen",
+      "startDate": "2027-10-17T09:30:00",
+      "endDate": null,
+      "locationName": "Viña Carmen, Buin, R. Metropolitana, CL",
+      "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTIvMTUvOWw1OG9lbW82al9waG90b18xNzc4MzYyOTUwMTc5Xzg4ZjZjODQyM2Y4ZC5qcGciXSxbInAiLCJ0aHVtYiIsIjEyMDB4NjMwIyJdXQ?sha=fee81b3d8162fdb6",
+      "url": "https://tusdesafios.com/events/desafio-trail-vina-carmen-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Cosacos Trail",
