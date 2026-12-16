@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:35:59.181Z",
+  "updatedAt": "2026-12-16T01:22:51.392Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -796,6 +796,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "V CROSS DE LISKAR",
+      "type": "carrera",
+      "startDate": "2027-02-06T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/3bbe4a02-1c27-4f4a-8404-8ca6278f59ba_custom2.jpg",
+      "url": "https://web.rockthesport.com/es/event/v-cross-de-liskar",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail des Calanques",
       "startDate": "2027-02-07",
       "endDate": "2027-02-07",
@@ -937,7 +949,7 @@
       "name": "XI CARREIRA POR MONTAÑA A CAMELIA 2027",
       "type": "carrera",
       "startDate": "2027-02-14T08:45:00",
-      "endDate": null,
+      "endDate": "2027-02-14T00:00:00.000Z",
       "locationName": "Coruña (A)",
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/3d25aab2-5161-41e3-8140-8442d9fedef1_custom1.jpeg",
