@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:29:16.736Z",
+  "updatedAt": "2026-12-17T05:54:37.523Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -3058,6 +3058,17 @@
       "url": "https://web.rockthesport.com/es/event/canfranc-canfranc-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Carrera por Montaña Las Dehesas",
+      "startDate": "2027-09-26",
+      "endDate": "2027-09-26",
+      "locationName": "Cercedilla, Madrid, España",
+      "image": "https://img.rockrunners.es/rockrunners/logos/logo_white_bg_black_qf7ama.png",
+      "url": "https://www.rockrunners.es/carreras/evento/carrera-por-montana-las-dehesas",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Campionat Autonòmic Individual i per Clubs FEMECV 2027, Elx",
