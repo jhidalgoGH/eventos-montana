@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:54:37.523Z",
+  "updatedAt": "2026-12-17T11:47:06.429Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -859,7 +859,7 @@
       "endDate": null,
       "locationName": "Alicante/Alacant",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/4f41de25-4fdb-475b-9a0b-3ed77e6fd7d0.png",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/11c137d4-7079-497a-8044-8748145d42a5_custom1.jpeg",
       "url": "https://web.rockthesport.com/es/event/xiv-mitja-marato-ocaive-pedreguer-9e-circuit-trail-marina-2627",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -1024,7 +1024,7 @@
       "endDate": null,
       "locationName": "Gipuzkoa",
       "country": "España",
-      "image": null,
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/db0e35d6-db6b-4e19-ba73-28d19042e7aa.jpg",
       "url": "https://web.rockthesport.com/es/event/negu-trail-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
