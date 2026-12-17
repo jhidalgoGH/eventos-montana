@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:35:52.102Z",
+  "updatedAt": "2026-12-17T21:24:01.795Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -1350,6 +1350,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "TRAIL AIBAR - OIBARKO MENDI LASTERKETA 2027",
+      "type": "carrera",
+      "startDate": "2027-02-28T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/798ee635-6dd5-4ffd-bc4a-01130cfed3a3.png",
+      "url": "https://web.rockthesport.com/es/event/trail-aibar-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Pinsapo Trail 29 km",
       "startDate": "2027-03",
       "endDate": null,
@@ -1793,6 +1805,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/ab920f64-61f0-4b40-a71c-455707926919.jpeg",
       "url": "https://web.rockthesport.com/es/event/unda-armikelo-mendi-lasterketa-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "TRAIL DEL TAMBURIELLO 2027",
+      "type": "carrera",
+      "startDate": "2027-03-20T10:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/a7c754e7-c599-4ca9-9490-a81868caa6c5.jpg",
+      "url": "https://web.rockthesport.com/es/event/trail-del-tamburiello-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2532,6 +2556,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "X. SEGURA ZERAIN MENDI LASTERKETA 2027",
+      "type": "carrera",
+      "startDate": "2027-05-09T09:30:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/f9f84e91-d7b3-4099-a364-7a0ecb9d8378.jpg",
+      "url": "https://web.rockthesport.com/es/event/x-segura-zerain-mendi-lasterketa-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Zazpibide Trail 2027",
       "type": "carrera",
       "startDate": "2027-05-09T10:00:00",
@@ -2657,7 +2693,7 @@
       "endDate": null,
       "locationName": "Bizkaia",
       "country": "España",
-      "image": null,
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/c4f79ea2-c190-44b2-88cc-ade2a126bdaf.jpg",
       "url": "https://web.rockthesport.com/es/event/iv-7-pago-mendi-laskerketa",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -2916,6 +2952,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10635/library/root/90244d22-d998-4135-b40f-9417b860c970.jpg",
       "url": "https://web.rockthesport.com/es/event/riano-trail-run-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "XI TRAIL BRONCHALES 2027",
+      "type": "carrera",
+      "startDate": "2027-06-26T07:00:00",
+      "endDate": "2027-06-27T13:00:00",
+      "locationName": "Teruel",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/e19f468a-1638-44e7-8706-4f1ad8f4e9a1.png",
+      "url": "https://web.rockthesport.com/es/event/xi-trail-bronchales-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
