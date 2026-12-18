@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:55:06.499Z",
+  "updatedAt": "2026-12-18T11:28:32.395Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -3066,7 +3066,7 @@
       "startDate": "2027-07-30T08:00:00",
       "endDate": "2027-08-01",
       "locationName": "Quito, Ecuador, AR",
-      "image": null,
+      "image": "https://trailsight.app/images/events/1774428392_2026-quito-trail.webp",
       "url": "https://www.carrerasdecalleytrail.com.ar/carrera/quito-trail-ecuador-by-utmb-2027",
       "type": "travesia",
       "source": "google-alerts",
@@ -3139,6 +3139,17 @@
       "image": "https://img.rockrunners.es/rockrunners/logos/logo_white_bg_black_qf7ama.png",
       "url": "https://www.rockrunners.es/carreras/evento/carrera-por-montana-las-dehesas",
       "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Cascada Trail",
+      "startDate": "2027-10-02T07:00:00",
+      "endDate": null,
+      "locationName": "Cascada de las Ánimas, San José de Maipo, R. Metropolitana, CL",
+      "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTIvMTgvMmx2enpveWt4bF9jYXNjYWRhX3RyYWlsLmpwZyJdLFsicCIsInRodW1iIiwiMTIwMHg2MzAjIl1d?sha=6d2b9f09200761f3",
+      "url": "https://tusdesafios.com/events/cascada-trail-2027",
+      "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
     },
