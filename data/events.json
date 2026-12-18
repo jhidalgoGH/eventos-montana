@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:24:01.795Z",
+  "updatedAt": "2026-12-18T05:55:06.499Z",
   "events": [
     {
       "name": "Competición navideña de escalada en Navalafuente",
@@ -2288,6 +2288,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XII CARRERA DE MONTAÑA VILLAMALUR-SIERRA ESPADÁN",
+      "type": "carrera",
+      "startDate": "2027-04-18T08:00:00",
+      "endDate": null,
+      "locationName": "Castellón/Castelló",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10386/library/root/d700338b-5abc-4d73-9937-91b88c385306.jpeg",
+      "url": "https://web.rockthesport.com/es/event/xii-carrera-de-montana-villamalur-sierra-espadan",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "XIII Trail Requena, el Rebollar",
       "type": "carrera",
       "startDate": "2027-04-18T09:00:00",
@@ -2847,6 +2859,18 @@
       "url": "https://itra.run/Races/RaceDetails/Picos.de.Europa.Travesera.Integral.Travesera.Integral.Picos.de.Europa/2027/120731",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "XXVI PETJADA-VOLTA AL TERME DE SANT JOAN DE MORÓ I IX MITJA PETJADA",
+      "type": "carrera",
+      "startDate": "2027-06-12T07:30:00",
+      "endDate": null,
+      "locationName": "Castellón/Castelló",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/xxvi-petjada-volta-al-terme-de-sant-joan-de-moro-i-ix-mitja-petjada",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Backyar ultra los verdaderos heroes",
