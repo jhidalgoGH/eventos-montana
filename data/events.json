@@ -1,29 +1,6 @@
 {
-  "updatedAt": "2026-12-18T21:15:52.191Z",
+  "updatedAt": "2026-12-19T05:54:44.004Z",
   "events": [
-    {
-      "name": "Competición navideña de escalada en Navalafuente",
-      "startDate": "2026-12-18T18:00:00+01:00",
-      "endDate": null,
-      "locationName": "Polideportivo, Navalafuente, Navalafuente, Madrid, ES",
-      "image": "https://pueblus.com/api/og?title=Competici%C3%B3n%20navide%C3%B1a%20de%20escalada%20en%20Navalafuente&subtitle=Navalafuente",
-      "url": "https://pueblus.com/eventos/competicion-navidena-de-escalada-2026-navalafuente",
-      "type": "escalada",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 14/12 al 18/12",
-      "type": "escalada",
-      "startDate": "2026-12-18T19:30:00",
-      "endDate": "2026-12-18T22:00:00",
-      "locationName": "Valladolid",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
-      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
     {
       "name": "Huellitas Trail + Challenge Cuarta Edición",
       "startDate": "2026-12-19T00:00:00.000Z",
@@ -31,6 +8,17 @@
       "locationName": "Guambi, Puembo, Puembo, Pichincha, EC",
       "image": "https://runningecuador.com/races/huellitas_trail_challenge_4ta_edicion.webp",
       "url": "https://runningecuador.com/carreras/huellitas_trail_challenge_cuarta_edicion_2026/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Merrell Trail Club «Último Trail» 2026",
+      "startDate": "2026-12-19T05:00:00-05:00",
+      "endDate": "2026-12-19T05:00:00-05:00",
+      "locationName": "Morro Solar, Chorrillos, Lima, Perú",
+      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/12/merrell-trail-club-ultimo-trail-2026.webp",
+      "url": "https://www.running4peru.com/eventos/merrell-trail-club/",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
