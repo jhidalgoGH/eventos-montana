@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:53:19.864Z",
+  "updatedAt": "2026-12-19T17:35:44.328Z",
   "events": [
     {
       "name": "Huellitas Trail + Challenge Cuarta Edición",
@@ -909,6 +909,17 @@
       "url": "https://itra.run/Races/RaceDetails/TAUT.TERRAS.DO.ANCIAO.ULTRA.TRAIL.500K....The.Ancient.Quest/2027/119016",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "XII Carrera por Montaña Subida al Camorro",
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "locationName": "Castañar de Ibor, Cáceres, ES",
+      "image": "https://aoptyhqzvrjtazlnrsro.supabase.co/storage/v1/object/public/race-images/d0973610-c476-41da-bcd9-85dc00d6e293/cover-fb15543adcf81559.jpg",
+      "url": "https://stridenapp.com/carreras/xii-carrera-por-montana-subida-al-camorro-2027",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "III Trail Montes de Málaga 2027",
@@ -1937,6 +1948,17 @@
       "url": "https://itra.run/Races/RaceDetails/9º.Trail.do.Texugo.Ultra.Trail...45k/2027/118200",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Trail des Salamandres",
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "locationName": "Léogeats, FR",
+      "image": "https://www.2peak.com/events/64790/image",
+      "url": "https://www.2peak.com/es/events/trail-des-salamandres-2027-64790",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "LA BATALLA DE LAS SARDINAS 2027",
