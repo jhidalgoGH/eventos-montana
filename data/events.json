@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:56:32.282Z",
+  "updatedAt": "2026-12-20T17:35:50.376Z",
   "events": [
     {
       "name": "TRAILSERIES COLLDEJOU",
@@ -2015,6 +2015,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/20671f1b-de7b-43bb-952b-dad77efab7d3.png",
       "url": "https://web.rockthesport.com/es/event/trail-de-los-torrollones-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "III PICU LA SENDA - BEZANES TRAIL 2027",
+      "type": "carrera",
+      "startDate": "2027-04-10T10:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/73cf7485-4507-46f0-ab3c-d7307a77c621.png",
+      "url": "https://web.rockthesport.com/es/event/iii-picu-la-senda-bezanes-trail-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
