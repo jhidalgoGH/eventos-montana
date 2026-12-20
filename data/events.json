@@ -1,133 +1,6 @@
 {
-  "updatedAt": "2026-12-19T20:22:58.141Z",
+  "updatedAt": "2026-12-20T05:55:11.533Z",
   "events": [
-    {
-      "name": "Huellitas Trail + Challenge Cuarta Edición",
-      "startDate": "2026-12-19T00:00:00.000Z",
-      "endDate": "2026-12-19T00:00:00.000Z",
-      "locationName": "Guambi, Puembo, Puembo, Pichincha, EC",
-      "image": "https://runningecuador.com/races/huellitas_trail_challenge_4ta_edicion.webp",
-      "url": "https://runningecuador.com/carreras/huellitas_trail_challenge_cuarta_edicion_2026/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Merrell Trail Club «Último Trail» 2026",
-      "startDate": "2026-12-19T05:00:00-05:00",
-      "endDate": "2026-12-19T05:00:00-05:00",
-      "locationName": "Morro Solar, Chorrillos, Lima, Perú",
-      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/12/merrell-trail-club-ultimo-trail-2026.webp",
-      "url": "https://www.running4peru.com/eventos/merrell-trail-club/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "XV Trail Muntanya de Vallada",
-      "type": "carrera",
-      "startDate": "2026-12-19T08:30:00",
-      "endDate": null,
-      "locationName": "Valencia/València",
-      "country": "España",
-      "url": "https://web.rockthesport.com/es/event/xv-trail-muntanya-de-vallada",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/cb9554e3-1618-49fb-a84b-b35596590d36.jpeg"
-    },
-    {
-      "name": "Bizkaia Kopa Trail / BKT 2026 / Zamudio",
-      "type": "carrera",
-      "startDate": "2026-12-19T09:00:00",
-      "endDate": "2026-12-19T14:00:00",
-      "locationName": "Bizkaia",
-      "country": "España",
-      "url": "https://web.rockthesport.com/es/event/bizkaia-kopa-trail-bkt-2026-zamudio",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2105/library/root/7213c955-1461-449a-a8e3-d992823ec0c3.png"
-    },
-    {
-      "name": "Iberika Trail – San Silvestre Pedrezuela 2026",
-      "startDate": "2026-12-19T10:00:00+01:00",
-      "endDate": "2026-12-19T14:30:00+01:00",
-      "locationName": "Pedrezuela (Madrid)",
-      "image": "https://www.fororunners.es/wp-content/uploads/2026/09/fororunners-compartir-1200x630.jpg",
-      "url": "https://www.fororunners.es/event/iberika-trail-san-silvestre-pedrezuela-2026/",
-      "type": "carrera",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Sansilbestrail NX 2026",
-      "type": "carrera",
-      "startDate": "2026-12-19T10:30:00",
-      "endDate": null,
-      "locationName": "Navarra",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/2055/custom/root/7814ab50-ff08-4047-bc8b-6be49a629873_custom1.png",
-      "url": "https://web.rockthesport.com/es/event/sansilbestrail-nx-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "TRAIL TRINCHERAS XYZ 2026",
-      "type": "carrera",
-      "startDate": "2026-12-19T11:00:00",
-      "endDate": "2026-12-20T14:00:00",
-      "locationName": "Castellón/Castelló",
-      "country": "España",
-      "image": "https://rockthesportv2.blob.core.windows.net/manager/2549/library/root/8d81e921-f0f6-456c-8dfe-df2835b60ec6.jpg",
-      "url": "https://web.rockthesport.com/es/event/trail-trincheras-xyz-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "SAN SILVESTRE DE AMIEVA 2026",
-      "type": "carrera",
-      "startDate": "2026-12-19T16:00:00",
-      "endDate": null,
-      "locationName": "Asturias",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/7c29922e-d3cf-4d45-b2cc-099a9255e48d.jpeg",
-      "url": "https://web.rockthesport.com/es/event/san-silvestre-de-amieva-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "Sunset Runnight - Trail Penco",
-      "startDate": "2026-12-19T17:30:00",
-      "endDate": null,
-      "locationName": "Fundo Cohiueco Penco, R. del Bío-Bío, CL",
-      "image": "https://tusdesafios.com/media/W1siZiIsIjIwMjYvMTEvMTMvODY2bmtkb3d4bl9waG90b18xNDgzNTI3ODc3NjUwX2EyOWZhMGRmNDljMC5qcGciXSxbInAiLCJ0aHVtYiIsIjEyMDB4NjMwIyJdXQ?sha=e822211aeba96a7e",
-      "url": "https://tusdesafios.com/events/sunset-runnight-trail-penco-2026",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 14/12 al 19/12",
-      "type": "escalada",
-      "startDate": "2026-12-19T19:30:00",
-      "endDate": "2026-12-19T22:00:00",
-      "locationName": "Valladolid",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/dc93610f-d7a9-4a5c-b103-af577b51d267/library/root/2d337707-f38c-47f9-a151-71c14a09627e.jpg",
-      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "Cielo Nocturno - Trail Running",
-      "startDate": "2026-12-19T21:00:00-03:00",
-      "endDate": null,
-      "locationName": "San Juan, AR",
-      "image": "https://ompmpobzmorlrcngrdbk.supabase.co/storage/v1/object/public/files_events/files_events/optimized/main_b99b8fa5b4d5dbb79c96a0ea41f9fffad2a4f745537b2e8650a851365f5343b0.webp",
-      "url": "https://sanjuan.yendly.com/eventos/38101",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
     {
       "name": "TRAILSERIES COLLDEJOU",
       "type": "carrera",
@@ -3255,6 +3128,17 @@
       "url": "https://web.rockthesport.com/es/event/eurafrica-trail-cadiz-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Vulcano Ultra Trail 2027",
+      "startDate": "2027-12-11",
+      "endDate": null,
+      "locationName": "Petrohué, Parque Nacional Vicente Pérez Rosales, Puerto Varas, Los Lagos, CL",
+      "image": "https://cdn.tumeta.cl/images/events/f78a5a59282777124f256d97/cover_v1.webp",
+      "url": "https://tumeta.cl/events/vulcano-ultra-trail-puerto-varas-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     }
   ]
 }
