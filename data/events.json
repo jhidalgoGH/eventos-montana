@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:55:00.080Z",
+  "updatedAt": "2026-12-21T13:14:05.370Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -988,6 +988,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "LEZO-JAIZKIBEL MENDI LASTERKETA 2027",
+      "type": "carrera",
+      "startDate": "2027-02-21T10:00:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/b82b192e-0229-4262-a184-36908fa39084.jpg",
+      "url": "https://web.rockthesport.com/es/event/lezo-jaizkibel-mendi-lasterketa-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "IberiKa Trail Guadalix de la Sierra 2027",
       "startDate": "2027-02-21T10:15:00+01:00",
       "endDate": "2027-02-21T14:30:00+01:00",
@@ -1662,7 +1674,7 @@
     {
       "name": "UNICAJA ULTRA SIERRA NEVADA 2027",
       "type": "carrera",
-      "startDate": "2027-04-02T22:00:00",
+      "startDate": "2027-04-02T22:30:00",
       "endDate": null,
       "locationName": "Granada",
       "country": "España",
