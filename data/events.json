@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:35:28.069Z",
+  "updatedAt": "2026-12-22T22:14:06.443Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -2766,6 +2766,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/c1783fa0-3aae-4727-af6e-7482037f2d27/library/root/0b585d5e-3a45-4c54-8b94-323dcd9410a2.jpg",
       "url": "https://web.rockthesport.com/es/event/ardibidepikua-bertikala-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "X Amanece por chiva, Maratón Nocturno",
+      "type": "carrera",
+      "startDate": "2027-06-12T21:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/83783f1d-9b30-4c33-9476-9a274d1af159_custom1.png",
+      "url": "https://web.rockthesport.com/es/event/x-amanece-por-chiva-maraton-nocturno",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
