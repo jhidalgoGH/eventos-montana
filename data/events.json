@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:54:46.155Z",
+  "updatedAt": "2026-12-22T12:50:12.696Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -269,6 +269,17 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "1.er Trail Running de Bomberos de Contulmo",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "locationName": "Contulmo, Región del Biobío, Contulmo, Región del Biobío, CL",
+      "image": "https://andestrail.cl/ilustraciones/246-1-er-trail-running-de-bomberos-de-contulmo.jpg",
+      "url": "https://andestrail.cl/carreras/1-er-trail-running-de-bomberos-de-contulmo/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
       "name": "Serralades de Barxeta -  Mabu 2027, LMVS. 26/27",
       "type": "carrera",
       "startDate": "2027-01-17T07:00:00",
@@ -336,6 +347,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/13943/library/root/41c205c9-0e38-4aa6-b364-1df19a6407a0.jpg",
       "url": "https://web.rockthesport.com/es/event/curso-vertical-life-arbitros-de-escalada",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Carnival Cuerva Run",
+      "type": "carrera",
+      "startDate": "2027-01-23T12:00:00",
+      "endDate": null,
+      "locationName": "Murcia",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/5d01e2e9-99e8-44b4-8916-a509ecdd33d9.png",
+      "url": "https://web.rockthesport.com/es/event/carnival-cuerva-run",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1672,6 +1695,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XV Donostia Hondarribia - Talaia Bidea",
+      "type": "carrera",
+      "startDate": "2027-03-21T09:30:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/624/library/root/089fb745-5b00-443b-b5fd-ee23714a5ad1.jpg",
+      "url": "https://web.rockthesport.com/es/event/xv-donostia-hondarribia-talaia-bidea",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "OxaTrail 2027",
       "startDate": "2027-03-26T00:00:00-05:00",
       "endDate": "2027-03-26T23:59:59-05:00",
@@ -2255,6 +2290,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "Pagoeta Mendi Lasterketa (21km) eta Mistoa (8km) 2027",
+      "type": "carrera",
+      "startDate": "2027-04-25T09:30:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/29c8cf1c-b1d1-4cd3-bfce-982f425e23f3.jpeg",
+      "url": "https://web.rockthesport.com/es/event/pagoeta-mendi-lasterketa-21km-eta-mistoa-8km-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail Running de La Lentejada 19 km",
       "startDate": "2027-05",
       "endDate": null,
@@ -2735,6 +2782,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XII. T3T MENDI MARATOIA 2027",
+      "type": "carrera",
+      "startDate": "2027-06-13T08:00:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/50eb7347-9f7e-4c72-95b1-05fbe281df53.jpg",
+      "url": "https://web.rockthesport.com/es/event/xii-t3t-mendi-maratoia-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "CANNELLE TRAIL 2027",
       "type": "carrera",
       "startDate": "2027-06-13T08:30:00",
@@ -2743,6 +2802,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/82/custom/root/31e5b16e-f42e-4d6f-a99b-74388c1fb8c1_custom1.jpg",
       "url": "https://web.rockthesport.com/es/event/cannelle-trail-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "X. TOLOSALDEKO 2 TONTORRAK 2027",
+      "type": "carrera",
+      "startDate": "2027-06-13T09:00:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/4f8d587a-64db-4438-b13e-b48978ee3af2.jpg",
+      "url": "https://web.rockthesport.com/es/event/x-tolosaldeko-2-tontorrak-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },

@@ -1,6 +1,188 @@
 {
   "mentions": [
     {
+      "title": "El calendario de carreras populares de Madrid (y alrededores) en 2027 - Runner's World",
+      "url": "https://www.runnersworld.com/es/training/a74691129/calendario-carreras-running-madrid/",
+      "typeHint": "carrera",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/8fc558ea-17e2-48f3-a958-9a0b95e4bbc8.jpeg?crop=1xw:0.75xh;0xw,0.156xh&amp;resize=1200:*",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "La San Silvestre Solidaria de Priego cumple veinte años con una edición a beneficio de Alfusal",
+      "url": "https://priegodigital.es/noticia/17292-la-san-silvestre-solidaria-de-priego-cumple-veinte-anos-con-una-edicion-a-beneficio-de-alfusal",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "For decades, we've studied how runners move, observing athletes on various terrains ... - Instagram",
+      "url": "https://www.instagram.com/reel/DhNpH0OMujM/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945690301_17918276775592178_4086793606773409528_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=U-gcJKTCYdoQ7kNvwHTk7sN&amp;_nc_oc=AdpBkiBm0OKN2pdKlS2HezycVF82sejjYNzWoZWwM3-iOd5oVf1h4lUsPe7yKrQmkiY&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.cdninstagram.com&amp;_nc_gid=VV6TJ7QIDbSpgSAxDL6JFg&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUOAAAA&amp;oh=00_AQUXN0vRTk6XF2nDW_lz1AFmcEZGaOuYMVYZFs_Mrt8uvQ&amp;oe=6B303A22",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Kilian Jornet, atleta: “Sé que tengo casi 40 años y no podré rendir a este nivel mucho más ...",
+      "url": "https://www.mundodeportivo.com/running/20261222/1004265918/kilian-jornet-atleta-40-anos-no-podre-rendir-nivel-todavia-hay-margen-mejora-me-da-motivacion-volver-atl.html",
+      "typeHint": "travesia",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/22/6b2a44026f97b.png",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Ronaldo Guerra logra el segundo lugar en el Chimborazo Endurance 2026 - Diario La Hora",
+      "url": "https://www.lahora.com.ec/tungurahua/ronaldo-guerra-logra-el-segundo-lugar-en-el-chimborazo-endurance-2026-20261221-0060.html",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Trail familiar “El Día Más Largo” en Cerro Alarkén - El Diario del Fin del Mundo",
+      "url": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/22/119207-trail-familiar-el-dia-mas-largo-en-cerro-alarken",
+      "typeHint": "travesia",
+      "image": "http://www.eldiariodelfindelmundo.com/uploads/imagenes/repositorio/2026/12/21/76560/202612210858282d9940fca06a19b1cbd5c77a28fa4a8e.jpg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "El sendero de Navarra que permite correr junto a un río entre paredes de roca - Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/running/20261222/1004265689/sendero-navarra-permite-correr-rio-paredes-roca-ruta-disfrutar-invierno-paisaje-grandes-exigencias-tecnicas-rts.html",
+      "typeHint": "travesia",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b2940f7d2be7.r_d.307-305-20000.jpeg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "BBCLA y CMPC se reúnen para proyectar grandes desafíos deportivos para el 2027",
+      "url": "https://radiocamilatv.cl/portal/noticia/24781/bbcla-y-cmpc-se-reunen-para-proyectar-grandes-desafios-deportivos-para-el-2027",
+      "typeHint": "travesia",
+      "image": "https://www.radiocamilatv.cl/portal/core/controllers/Noticias/imagen/21-12-2026_23-42-58gemini_generated_image%284%29.jpeg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Las zapatillas de trail running de ASICS que están rebajadas a solo 54 - Sportlife",
+      "url": "https://www.sportlife.es/soycorredor/material-running/las-zapatillas-de-trail-running-de-asics-que-estan-rebajadas-a-solo-54_338172_102_amp.html",
+      "typeHint": "travesia",
+      "image": "https://www.sportlife.es/soycorredor/uploads/s1/15/60/51/17/gel-venture-10_7_1200x690.jpeg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Celia Pedraza: “Al ser madre dejas atrás un poco tu propia identidad y, haciendo deporte digo",
+      "url": "https://www.womenshealthmag.com/es/lifestyle/a74609342/celia-pedraza-maternindad-deporte-hyrox/",
+      "typeHint": "travesia",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/3628c4e9-4841-4fa8-b7b3-b592b0b1c26c.jpg?crop=0.809xw:0.329xh;0.156xw,0.049xh&amp;resize=1200:*",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Canfranc Estación a Jaca: trail 24K por Camino de Santiago aragonés. - Carrerasdemontana.com",
+      "url": "https://carrerasdemontana.com/2026/12/22/canfranc-estacion-jaca-mayayo/",
+      "typeHint": "travesia",
+      "image": "https://carrerasdemontana.com/wp-content/uploads/2019/02/rutas-canfranc-pirineo-aragones-15.jpg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "I love running on volcanoes! There's a special energy here. #trailrunninglife #trailrunners #runninglife",
+      "url": "https://www.instagram.com/reel/DhPcVKqysqp/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958936005_17999569287067465_2111563275813987799_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=aO4a7985pY0Q7kNvwHiRd2_&amp;_nc_oc=Adrc2diqt_MVbfi7ZtGugJeGt5_uYpQKJaRgrTJ0d3Ltzf36gdIejemBy8WrTTpM9p0&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-2.cdninstagram.com&amp;_nc_gid=Ypm_tna5-qPRGFDGl8U_-w&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUOAAAA&amp;oh=00_AQVx6nXZECmDYKgbcB3I4OZvxisHX41GgcNHTZIi71gyPA&amp;oe=6B303432",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Full Sport amplía su portafolio con el lanzamiento de Dragon Punch - LatinSpots.com",
+      "url": "https://www.latinspots.com/noticia/full-sport-ampla-su-portafolio-con-el-lanzamiento-de-dragon-punch/99762?section=negocios",
+      "typeHint": "travesia",
+      "image": "https://static.latinspots.com/notas/nota_99762.jpg?timestamp=1797883130",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Mesh - Outdoor - Trail Running - Violeta | adidas MX",
+      "url": "https://www.adidas.mx/mesh-outdoor-trail_running-violeta",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Diego Zazo y Ana Isabel Gutiérrez repiten trono en la Carrera de Navidad - Deportes Ávila",
+      "url": "https://deportesavila.es/diego-zazo-y-ana-isabel-gutierrez-repiten-trono-en-la-carrera-de-navidad",
+      "typeHint": "travesia",
+      "image": "https://deportesavila.es/wp-content/uploads/2026/12/Podium-copia.jpg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fechas y sedes Campeonatos de la Región de Murcia de Trail Running Tª 2027 - FAMU",
+      "url": "https://www.famu.es/fechas-y-sedes-campeonatos-de-la-region-de-murcia-de-trail-running-ta-2027/",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Goierri, capital mundial del trail running - Noticias de Gipuzkoa",
+      "url": "https://www.noticiasdegipuzkoa.eus/sociedad/2026/12/22/goierri-capital-mundial-trail-running-11879958.html",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Zapatillas de trail running HOKA Torrent 4 Hombre Black/Asphalt Grey",
+      "url": "https://cl.hoka.com/products/zapatillas-torrent-4-hombre-black-asphalt-grey-hk1155115bhlt",
+      "typeHint": "travesia",
+      "image": "http://cl.hoka.com/cdn/shop/files/HOKA_HK1155115BHLT_VIEW1.jpg?v=1797538044",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "“Estoy muy contento con lo que se generó”: el balance de Agustín Pecantet tras un año de ...",
+      "url": "https://radiorafaela.com.ar/locales/estoy-muy-contento-con-lo-que-se-genero-el-balance-de-agustin-pecantet-tras-un-ano-de-grandes-resultados",
+      "typeHint": "travesia",
+      "image": "https://cdnartic.ar/ozxkR3SGajAREn8zYzcJMurvLIM=/1200x630/smart/filters:format(jpeg):quality(70)/https://radiorafaela.cdnartic.ar/media/2026/12/agustin_pecantet.webp",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Trail runs March 2027 in Asturias",
+      "url": "https://running.life/trail-running-calendar/spain/asturias/march-2027",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Santi Padrós, Sarah Haase y Marco Reolon llevan la adrenalina al mixto con 'Norepinefrina' M8/+",
+      "url": "https://www.desnivel.com/escalada-hielo/santi-padros-sarah-haase-y-marco-reolon-llevan-la-adrenalina-al-mixto-con-norepinefrina-m8/",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Picos de Europa, ¿qué ganamos y qué perdemos los montañeros con la nueva normativa?",
+      "url": "https://www.desnivel.com/excursionismo/picos-de-europa-que-ganamos-y-que-perdemos-los-montaneros-con-la-nueva-normativa/",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Joe Kinder encadena 'Death of Villains' 9a+ a los 46 años - Desnivel.com",
+      "url": "https://www.desnivel.com/escalada-roca/joe-kinder-encadena-death-of-villains-9a-a-los-46-anos/",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Incorporación de nuevos deportes y disciplinas a los Juegos del Sudeste Asiático 34:",
+      "url": "https://www.vietnam.vn/es/bo-sung-mon-phan-mon-tai-sea-games-34",
+      "typeHint": "escalada",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/22/1797927800780_do-the-kien.jpeg",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Ana Alonso regresa al lugar de su cumbre olímpica para iniciar la Copa del Mundo, junto a ...",
+      "url": "https://fadmes.es/ana-alonso-regresa-al-lugar-de-su-cumbre-olimpica-para-iniciar-la-copa-del-mundo-junto-a-maria-ordonez/",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Hockey, golf y equitación podrían desaparecer de los juegos olímpicos - PressReader",
+      "url": "https://www.pressreader.com/germany/deutsche-welle-spanish-edition/20261221/282003269556453",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-22"
+    },
+    {
       "title": "Cielo Nocturno Trail: Yoel Giménez y Yanina Trigo se quedaron con la séptima edición",
       "url": "https://www.diariodecuyo.com.ar/pasion-deportiva/cielo-nocturno-trail-yoel-gimenez-y-yanina-trigo-se-quedaron-la-septima-edicion-n6591747",
       "typeHint": "travesia",
@@ -517,188 +699,6 @@
       "typeHint": "travesia",
       "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t1.6435-9/93852213_2905936952775065_2940521480573681664_n.jpg?stp=dst-jpg_tt6&amp;cstp=mx2048x1152&amp;ctp=p600x600&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=0b1479&amp;_nc_ohc=1Jb9EqvhyakQ7kNvwHB_vLr&amp;_nc_oc=Adr21p4GrTO1vmmWY_1Pk3w2ZxdTHIHG5QXeom8dYHlBNXXHabqxqEOuWkezcfS8eCk&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=IK1pF0RgCp6el3pJaNkOkw&amp;_nc_ss=7c389&amp;oh=00_AQUg9V_MBdwV97lt2Q4zMYzFbvt0j1lQG5sDR0c3xTbr0w&amp;oe=6B509F4B",
       "date": "2026-12-21"
-    },
-    {
-      "title": "Trail Running - Foto Emoción",
-      "url": "https://www.fotoemocion.eu/galeria/trail-running",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-21"
-    },
-    {
-      "title": "¡De Estados Unidos a las montañas de Xicotepec! Shelby Farrell, especialista en ultradistancia ...",
-      "url": "https://www.facebook.com/ultratrailmexico/posts/de-estados-unidos-a-las-monta%C3%B1as-de-xicotepec-shelby-farrell-especialista-en-ult/1622824846546266/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.71878-15/958217904_2179176246025343_7525408060828344991_n.png?stp=dst-jpg_tt6&amp;cstp=mx1080x1350&amp;ctp=p600x600&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=cae128&amp;_nc_ohc=OGyDqzdzNdUQ7kNvwFySEpq&amp;_nc_oc=Adok9wbu025mqkGubstOwPa3HPF5IjzTd_Rr0ZcWK8ydw5LB_iN3e3UN_Gwn66jZb9Y&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=lX_dWmBYcsaFy48TuZiNUA&amp;_nc_ss=7c389&amp;oh=00_AQUZKPHk7u9TKYYesEDsaS3tgcSSxoH7F6-8mpJz2TOqtQ&amp;oe=6B2E9690",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Chalecos para trail Running ⛰️ #viralvideo #explorer | TikTok",
-      "url": "https://www.tiktok.com/@isra.viajando.ec/video/7721537656747724052",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Wayra Ñan Trail Fecha: 20-12-2026 #runningtrail Canguahua Cayambe - Facebook",
-      "url": "https://www.facebook.com/ccatucuamba/videos/wayra-%C3%B1an-trail-fecha-20-12-2026-runningtrail-canguahua-cayambe/1124799020595674/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/906328482_1209865661565610_1630804762900181774_n.jpg?_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=a27664&amp;_nc_ohc=JUzYkW0Ofd0Q7kNvwEzwlwW&amp;_nc_oc=AdpWpylEDnkpXJw2neVoHTPFIuLx7EDPIj0TLK40CW58QrAhkhOtVHGUVvpgffeP8d4&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=KHMrJf1SWNyNhjFtsJ8rAQ&amp;_nc_ss=7c389&amp;oh=00_AQXL7GpiFyh47Wt_NB9g59pcmxwu4Wkd9azR8Y_YJIA1vw&amp;oe=6B2EA163",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "MATÍAS GÓMEZ SE QUEDÓ CON LOS 15K EN ARRECIFES. \"Llegó la última carrera del año ...",
-      "url": "https://www.facebook.com/news965/posts/mat%C3%ADas-g%C3%B3mez-se-qued%C3%B3-con-los-15k-en-arrecifes-lleg%C3%B3-la-%C3%BAltima-carrera-del-a%C3%B1o-e/1912475300449835/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.71878-15/958905725_1561403456038604_1572667452393552603_n.jpg?_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=a27664&amp;_nc_ohc=VmYMJ9fau_sQ7kNvwGAdXuR&amp;_nc_oc=AdqtUIj3VKOCQ31-GlqqRK3DZU9t59f837amj_N2CwKoheoXSLvzErDVZH6VbETBdDQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=8J5IJeK4Wloq4Qeoo6BLMA&amp;_nc_ss=7c389&amp;oh=00_AQU6sgQrMUeTeTfPagA6EHaocJAdO2C03h0GrAp3ZZ19ug&amp;oe=6B2E8156",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Trail running | Carreras y entrenamientos de montaña - YouTube",
-      "url": "https://www.youtube.com/playlist?list=PLL9Ua-17QJ6o",
-      "typeHint": "travesia",
-      "image": "https://i.ytimg.com/vi/60xJCz4t8B0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDe23bgrlvmXw-Ya9XBnA30xfGA2g&amp;days_since_epoch=20808",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Liga Hypermotion. Jornada 19. CD Castellón- Granada CF (1-0) - iVoox",
-      "url": "https://www.ivoox.com/liga-hypermotion-jornada-19-cd-castellon-granada-cf-audios-mp3_rf_185655622_1.html",
-      "typeHint": "travesia",
-      "image": "https://static-1.ivoox.com/audios/3/9/a/9/39a92efba223ffffa0250adeece8b563_XXL.jpg",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Stereo100Noticias on X: \" Más de 700 atletas cruzaron la meta del Trail Running ...",
-      "url": "https://x.com/stereo100xela/status/2134766704530268624",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Zapatillas Trail Running Hombre Merrell Morphaxis - Saga Falabella",
-      "url": "https://www.falabella.com.pe/falabella-pe/product/21296017/zapatillas-trail-running-hombre-merrell-morphaxis/21296028",
-      "typeHint": "travesia",
-      "image": "https://media.falabella.com/falabellaPE/21296018_1/public",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Cascada del Medio, Vallecitos (Mendoza) · Trail running 10k · #080 - YouTube",
-      "url": "https://www.youtube.com/shorts/6R0g6xLA1Rg",
-      "typeHint": "travesia",
-      "image": "https://i.ytimg.com/vi/6R0g6xLA1Rg/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&amp;rs=AOn4CLC-DAYhLyQ6KvZfaws0att3k3OyVg",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "YEIFER QUEVEDO, ATLETA DE GUTIÉRREZ QUE CORRIÓ CON TENIS ... - Facebook",
-      "url": "https://www.facebook.com/100080093960481/posts/yeifer-quevedo-atleta-de-guti%C3%A9rrez-que-corri%C3%B3-con-tenis-venus-y-sin-ropa-adecuad/1199085396104581/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t51.82787-15/958777112_18408643126202170_6883543559128088864_n.jpg?_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=a27664&amp;_nc_ohc=YoE6BSV9GjIQ7kNvwF9I4sf&amp;_nc_oc=AdpTKa5xTl5e39dy60kmhEvNvegyDk6pUkHFgAVvYUfkViPL3cEx5IQS79xXzBWl_tI&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-2.xx&amp;_nc_gid=oAWeQIh_w9_R3lDXudBWjQ&amp;_nc_ss=7c389&amp;oh=00_AQXzqugzTxZhAuIafwgJx-l-57UCxBdJbdfwT7DpYjmW-Q&amp;oe=6B2E8B82",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Cascada del Yareta, Potrerillos (Mendoza) · Trail running 14k · #138 - YouTube",
-      "url": "https://www.youtube.com/shorts/q4OdxFBZj3Q",
-      "typeHint": "travesia",
-      "image": "https://i.ytimg.com/vi/q4OdxFBZj3Q/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&amp;rs=AOn4CLAvf4K7wR-h2DmuEDpFoGydkXHUNw",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Senderismo por Madrid: rutas por la Sierra donde corremos - Circuito 4 Desafíos",
-      "url": "http://circuito4desafios.com/senderismo-madrid",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Ski Classics Temporada XVIII: Clasificación tras el Tour de Bad Gastein - ProXCskiing",
-      "url": "https://www.proxcskiing.com/es/larga-distancia/ski-classics-season-xviii-standings-after-the-bad-gastein-tour/",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-21"
-    },
-    {
-      "title": "“Es importante que el montañismo vasco sea reconocido en la élite mundial” - Deia",
-      "url": "https://www.deia.eus/bizkaia/2026/12/20/ricardo-hernani-importante-montanismo-vasco-sea-reconocido-11873589.html",
-      "typeHint": "carrera",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "La montaña de Borriol vibra con una San Silvestre de les Ferreries de récord: Jordi Peris y ...",
-      "url": "https://www.elperiodicomediterraneo.com/deportes/2026/12/20/jordi-peris-sara-perez-ganan-running-borriol-137694690.html",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Quebrada del Medio, Guido (Mendoza) · Trail running 21k · #086 - YouTube",
-      "url": "https://www.youtube.com/shorts/x2u7EzKO-N4",
-      "typeHint": "travesia",
-      "image": "https://i.ytimg.com/vi/x2u7EzKO-N4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&amp;rs=AOn4CLD9M3MJ74jDr1RAruG7YTZMcRcqPQ",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Exterior Sintetico - Trail Running - Gris | adidas MX",
-      "url": "https://www.adidas.mx/exterior_sintetico-trail_running-gris",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "DESAFÍO TRAIL RUNNING PARQUEMET: este domingo se realizó una nueva edición ... - Instagram",
-      "url": "https://www.instagram.com/reel/DhLXQHQRIE0/",
-      "typeHint": "travesia",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958842884_3105479036481113_8928676829979890649_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=3I-Zzkq1SiQQ7kNvwGak_mI&amp;_nc_oc=AdrLANRs_ZnZBpGKrF6YSCVAg9CMlygjl5LFkQKA7P8qOkkBP9q-KfPXqAQEWpw63bg&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;_nc_gid=7_N2OZMBPwAcbxGIHO-8Gg&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUOAAAA&amp;oh=00_AQW2saAK5awOPx42bwXbi8ETratlRtDDZaTdt_RZviUBGA&amp;oe=6B2E1684",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Trail Running Andalucia: ¿Buscas hacer tu PRIMERA ULTRA? El salto más allá de ...",
-      "url": "https://www.facebook.com/TrailAndalucia/posts/1788554819943866/",
-      "typeHint": "travesia",
-      "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/972153904_1740972124292008_8071203517829008739_n.png?stp=dst-jpg_tt6&amp;cstp=mx1080x1080&amp;ctp=s600x600&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=b96d88&amp;_nc_ohc=uW5VVjc5T8oQ7kNvwHgcc4T&amp;_nc_oc=AdqW4zVGrm37X3zUzDWPHP7X83r41w9geXPRKZ_W0Vsjkvk7rTZ8ADtOm4lKu0c5OAE&amp;_nc_zt=14&amp;_nc_ht=scontent-ord5-2.xx&amp;_nc_gid=bnrNY5mbTh4ZrT-lDO-zqg&amp;_nc_ss=7c389&amp;oh=00_AQVdsKJ2P3nLXm3swnoWwckYfv2SXJH_Umctn6FqUs9iRQ&amp;oe=6B2E0ADE",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "The 5 Best Trail Running Shoes of 2026 - Comfort and Grip for Your Adventures - YouTube",
-      "url": "https://m.youtube.com/watch?v=CBkk_rA2cZ8",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Podios para Gonzalo Casares y Franchu Valenzuela en la Vertical de Espot - FADMES",
-      "url": "https://fadmes.es/podios-para-gonzalo-casares-y-franchu-valenzuela-en-la-vertical-de-espot/",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Éxito de la I Travesía de Resistencia de Extremadura",
-      "url": "https://www.elperiodicoextremadura.com/deportes/2026/12/20/exito-travesia-resistencia-extremadura-137694303.html",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "I Travesía de Resistencia de Extremadura - FEXME",
-      "url": "https://fexme.com/2026/12/20/i-travesia-de-resistencia-de-extremadura-2/",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Kilian Bron escala montañas con la bici a la espalda en su aventura más personal",
-      "url": "https://www.todomountainbike.net/videos/kilian-bron-the-only-way-andreas-tonelli",
-      "typeHint": "escalada",
-      "image": "https://cdn.todomountainbike.net/images/articles/2026/kilian-bron-the-only-way-andreas-tonelli.jpg",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Contundente victoria del Sevilla sobre el Racing de Santander en La Liga",
-      "url": "https://www.saba.ye/es/news3863487.htm",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-20"
     }
   ]
 }
