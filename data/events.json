@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:54:56.601Z",
+  "updatedAt": "2026-12-23T12:28:47.162Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -1643,6 +1643,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/a7c754e7-c599-4ca9-9490-a81868caa6c5.jpg",
       "url": "https://web.rockthesport.com/es/event/trail-del-tamburiello-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "TRAIL LA CUESTA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-20T11:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/31bd10f7-7552-4eec-92a5-c3d84b2fc9a5_custom1.png",
+      "url": "https://web.rockthesport.com/es/event/trail-la-cuesta-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
