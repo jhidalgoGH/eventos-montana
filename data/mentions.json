@@ -1,6 +1,174 @@
 {
   "mentions": [
     {
+      "title": "Carrera por Montaña Ciudad de Teruel 2026 | WODira",
+      "url": "https://wodira.app/fr/events/carrera-por-montana-ciudad-de-teruel",
+      "typeHint": "carrera",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Carreras de montaña archivos - Página 383 de 396 - CARRERASDEMONTANA, POR MAYAYO",
+      "url": "https://carrerasdemontana.com/category/carreras-de-montana/page/383/",
+      "typeHint": "carrera",
+      "image": "https://carrerasdemontana.com/wp-content/uploads/2017/01/carrerasdemontana-com-logo-1500x500-twitter_1.png",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "La Comuna de Empalme reconoció a sus deportistas destacados del 2026",
+      "url": "https://elsurdiario.com.ar/articulo/la-comuna-de-empalme-reconocio-a-sus-deportistas-destacados-del-2026.php",
+      "typeHint": "travesia",
+      "image": "http://elsurdiario.com.ar/images/noticias/6894_1798060960.png",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "El turismo deportivo permanece un 24% más de tiempo en Canarias y favorece la economía local",
+      "url": "https://www.solactualidad.com/el-turismo-deportivo-permanece-un-24-mas-de-tiempo-en-canarias-y-favorece-la-economia-local/ver/ver_noticia/id_noticia/37681/volver/inicio/",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Salomon proyecta llegar a 10 tiendas propias en la Argentina con tres aperturas en 2027",
+      "url": "https://www.infobae.com/inhouse/2026/12/23/salomon-proyecta-llegar-a-10-tiendas-propias-en-la-argentina-con-tres-aperturas-en-2027/",
+      "typeHint": "travesia",
+      "image": "https://www.infobae.com/resizer/v2/2SJ5WKGQ5RFBZC5GDYCMGZJ7JE.jpeg?auth=018aaab74d102683e29b6ad073c187a333bacb863f0af503b37f6d0dc1b3c93e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Valdemoro volverá a repartir diamantes en el Campeonato de Madrid de Cross - Sportlife",
+      "url": "https://www.sportlife.es/soycorredor/noticias/cross-valdemoro-2027-campeonato-madrid-diamantes_338281_102.html",
+      "typeHint": "travesia",
+      "image": "https://www.sportlife.es/soycorredor/uploads/s1/15/63/53/54/photo-2026-12-23-19-28-20.jpeg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Ultra Trail de México - UTMX on Reels - Facebook",
+      "url": "https://www.facebook.com/ultratrailmexico/videos/1959933958322919/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t51.82787-15/966510321_18657353701009012_2303824308221175114_n.jpg?_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=a27664&amp;_nc_ohc=WKgaWfHJNpMQ7kNvwE7hwVu&amp;_nc_oc=AdpXFhSUnVSw2mMlEtejwx4wLQSlsmIAovG4xa7vZ_17ZTdeXHfsF0rsEMc8MTPt-JI&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.xx&amp;_nc_gid=lK5VdD9IPD9kE4dFDJ9xbw&amp;_nc_ss=7c389&amp;oh=00_AQXrKRpoHOoQdMYava38F44EQ9i8Pe2xwql_IvMbh2W6Qg&amp;oe=6B32045A",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Exterior Textil - Zapatillas - Senderismo Y Montanismo - Violeta | adidas AR",
+      "url": "https://www.adidas.com.ar/exterior_textil-zapatillas-senderismo_y_montanismo-violeta",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "El circuito mundial que llega a Chile - Diario AS",
+      "url": "https://chile.as.com/masdeporte/el-circuito-mundial-que-llega-a-chile-f202612-n/",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Correr en cinta vs al aire libre: el duelo que tus piernas sí notan - Ruta Running",
+      "url": "https://rutarunning.com/entrenamiento/correr-en-cinta-o-en-la-calle/",
+      "typeHint": "travesia",
+      "image": "https://rutarunning.com/wp-content/uploads/2026/12/Correr-en-cinta-vs-al-aire-libre.webp",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Tuvimos el agrado de charlar con Depa, un referente del trail, quien nos compartió su ... - Instagram",
+      "url": "https://www.instagram.com/reel/DhSsn7TiG0l/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958136650_1219113697737637_9193375462364734150_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=WwYyrAH1JPUQ7kNvwGK-s4t&amp;_nc_oc=Adr0-v4-RAKZinZdKu1sppiqQs-tTq57cHChjy2mJYo12kAu-3pdrI-Iz6OYYpWT5Co&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;_nc_gid=SN8C-UAyvUkrW7YMPxeAgA&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUKAAAA&amp;oh=00_AQUG7zpY-iXmVMsAMA9apFZIx7f20b-rtgVSVQ0R59u68w&amp;oe=6B321476",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "GrindStone Trail Running Festival by UTMB | Swoope, Estados Unidos | 24-25 sep 2027 (vie-sáb)",
+      "url": "https://ultraracecalendar.com/es/eventos/2263/grindstone-trail-running-festival-by-utmb/",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "‍♂️ Nuestro Guachinango Vengador ya se prepara para el Desafío Cerro Viejo de San Miguel ...",
+      "url": "https://www.facebook.com/laguiadelpueblo/videos/nuestro-guachinango-vengador-ya-se-prepara-para-el-desaf%C3%ADo-cerro-viejo-de-san-mi/2270297356909739/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t15.5256-10/964603186_2385918692183659_8394551805944052728_n.jpg?_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=596eb7&amp;_nc_ohc=JnTawjPMgS8Q7kNvwH7BBLl&amp;_nc_oc=AdqzAIKzkzEAYD-H6rCwpx779rnGz0ZlQ0K9ECjcW02GzXWvvd07vDS7UrcEPTXm6eQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.xx&amp;_nc_gid=l9QBwS86MP944yneYVNeBQ&amp;_nc_ss=7c389&amp;oh=00_AQWVQxLreLY0SlaWmHrzq1vG6CRvFEjYRCzHbOrGR6YqKQ&amp;oe=6B321FFC",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "0 DROP AND MORE SUPPORT FOR A TRAIL CLASSIC: ALTRA LONE PEAK 10 - YouTube",
+      "url": "https://www.youtube.com/watch?v=nrsSP8OVbSw",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Animate a esta nueva propuesta. Sumate a Vertical Trail en su primera edición. 🗓️13 y ...",
+      "url": "https://www.instagram.com/p/DhQ2jEUm8zJ/",
+      "typeHint": "travesia",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/968954558_18080262329685398_4299507015883066509_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=ohCXdbbVsvYQ7kNvwH_BoGP&amp;_nc_oc=AdpupCxW8HjCPNfEWRY22IaIJezf04NZWMdcVCs5MGbm3mqJ8ZLvqyHIP5t89NbWl78&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;_nc_gid=pDNp698dksKVBHUDmPbTkQ&amp;_nc_ss=7c789&amp;_nc_ct=FQQlFBUKLDwVChUKAAAA&amp;oh=00_AQVVZsYP0fS3A672PIOeW_xAoQereIVDq2tS9f4HCj0ZCg&amp;oe=6B3217F5",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Zapatillas de trail running para hombre SCOTT Kinabalu 3 Mid Gore-Tex - Decathlon",
+      "url": "https://www.decathlon.es/es/p/mp/zapatillas-de-trail-running-para-hombre-scott-kinabalu-3-mid-gore-tex/6af8768b-eb8d-4d2b-aec1-040f3fbcee5b/c251",
+      "typeHint": "travesia",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "El éxito de los pantalones de running holgados: los 5 diseños más cómodos para quienes ...",
+      "url": "https://www.runnersworld.com/es/zapatillas-correr-material-deportivo/a74769802/pantalones-de-running-holgados-correr-invierno/",
+      "typeHint": "travesia",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/eaaa56c5-880a-4e7d-8086-9476efb73330.jpeg?crop=1xw:0.75xh;0xw,0.173xh&amp;resize=1200:*",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "La Clase 1 del Turismo Pista habilita los binomios para el 2027 - Campeones",
+      "url": "https://campeones.com.ar/la-clase-1-del-turismo-pista-habilita-los-binomios-para-el-2027/",
+      "typeHint": "escalada",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/clase-turismo-pista-1.jpg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "El Campeonato de Andalucía de Tenis de Mesa de categorías inferiores regresa a Linares",
+      "url": "https://www.jaenhoy.es/deportes/campeonato-andalucia-tenis-mesa-categorias-inferiores-linares-2026-25-anos-despues_0_2008808728.html",
+      "typeHint": "escalada",
+      "image": "https://static.grupojoly.com/clip/9bd24028-10b2-401a-8b8f-c00edc0040e9_facebook-aspect-ratio_default_0.jpg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "De Córdoba al mundo: la veloz escalada de Renzo Barbuy - Campeones",
+      "url": "https://campeones.com.ar/de-cordoba-al-mundo-la-escalada-en-la-carrera-de-renzo-barbuy/",
+      "typeHint": "escalada",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/adb27e9a-2d7e-46d4-9a4d-bac0eea2e65c-e1798047338865.jpeg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Guterres alerta de la escalada de retórica sobre Cuba - Diario de Sevilla",
+      "url": "https://www.diariodesevilla.es/mundo/guterres-alerta-escalada-retorica-cuba_0_2008808820.html",
+      "typeHint": "escalada",
+      "image": "https://static.grupojoly.com/clip/8de92df6-18a4-43b7-b258-2eff438f28a6_facebook-aspect-ratio_default_0.jpg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Shauna Coxsey y Rotimi Odukoya: del rocódromo a una gran pared de Nigeria",
+      "url": "https://www.desnivel.com/general/shauna-coxsey-y-rotimi-odukoya-del-rocodromo-a-una-gran-pared-de-nigeria/",
+      "typeHint": "escalada",
+      "image": "https://www.desnivel.com/images/2026/12/si202612160086.jpg",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Emelec concreta alianza comercial con 22 marcas para la temporada 2027 - El Universo",
+      "url": "https://www.eluniverso.com/deportes/campeonato-ecuatoriano/emelec-concreta-alianza-comercial-con-22-marcas-para-la-temporada-2027-nota/",
+      "typeHint": "escalada",
+      "image": "https://www.eluniverso.com/resizer/v2/ZHMTS3ZHXFATZBEC7GIB7OPQQM.jpg?auth=6be7c1fd7c5e2c3ca740efbbff9d6c83110444310fc11f40e393d4088045b77b&amp;width=1008&amp;height=670&amp;quality=75&amp;smart=true",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Previa Banfield vs Talleres R. Escalada, Copa Argentina 1/32 - BeSoccer ES",
+      "url": "https://es.besoccer.com/partido/ca-banfield/talleres-remedios/2027292785",
+      "typeHint": "escalada",
+      "image": null,
+      "date": "2026-12-23"
+    },
+    {
       "title": "Francesca Iacaruso es la deportista del año: se quedó con el Círculo de Oro 2026",
       "url": "https://laopinionline.ar/articulo/francesca-iacaruso-es-la-deportista-del-ano-se-quedo-con-el-circulo-de-oro-2026",
       "typeHint": "travesia",
@@ -530,174 +698,6 @@
       "url": "https://www.facebook.com/cantabriadirecta/posts/el-reto-ya-est%C3%A1-en-marcha-te-lo-vas-a-perder-el-trail-riotuerto-2027-ya-tiene-su/1597812255714025/",
       "typeHint": "carrera",
       "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/980682383_1748760406588276_7269414611930338650_n.jpg?_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=596eb7&amp;_nc_ohc=QTfZzsqEF6YQ7kNvwGLYEyS&amp;_nc_oc=Adrdz5DwJqnRhV25Jd9cyuui_qWBTgUnXB6m7BA3Hj41dfng8x_pPVzYdi9qBk8C-pQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=t2N8d0sj6rNIZAnfaP0QCw&amp;_nc_ss=7c389&amp;oh=00_AQW_Nap2lhWM4Uif8DcpemQScPFiwhMpQke98j0COCcpTQ&amp;oe=6B30CCA5",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Clasificación · XV Carrera por Montaña Sierra de Chiva. - RUNK",
-      "url": "https://runk.run/carreras/rockthesport:xv-carrera-por-montana-sierra-de-chiva/clasificacion",
-      "typeHint": "carrera",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Marina Basso completó los 100K de El Cruce en Bariloche - El Fundador Online",
-      "url": "https://elfundadoronline.com/nota/69725-marina-basso-completo-los-100k-de-el-cruce-en-bariloche",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Salomon rebaja zapatillas con descuentos de hasta 30% - iProfesional",
-      "url": "https://www.iprofesional.com/actualidad/473011-salomon-rebaja-zapatillas-con-descuentos-de-hasta-30",
-      "typeHint": "travesia",
-      "image": "https://resizer.iproimg.com/unsafe/1280x720/assets.iprofesional.com/assets/jpg/2025/07/600490_landscape.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Amber Lynn Constant, la mujer que lleva casi un año subiendo montañas para romper un ...",
-      "url": "https://www.si.com/mx/mas-deporte/amber-lynn-constant-mujer-lleva-casi-ano-subiendo-montanas-romper-record-mundial",
-      "typeHint": "travesia",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_215,w_1080,h_607/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/shape/cover/sport/Amber-Lynn-Constant-3201116826d7ce6221bd761df8d1a75a.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "El árbol perfecto para los trail runner's ⭐️ ‍♀️ ¿Qué más le pondrían? - Instagram",
-      "url": "https://www.instagram.com/reel/DhQ0vKOPvl6/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/970774343_18379718614243958_7208743928110606839_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=ICo3g9ZHFCEQ7kNvwFQqxls&amp;_nc_oc=AdqpL43xgsd3jLF8PK3pGP4RcVr4TdQNQyRbOdafiPorHovYR_3W3Iia9wjtjt8yaKQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-2.cdninstagram.com&amp;_nc_gid=BbtBPrSPPlUJPiFMKF3hSg&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUOAAAA&amp;oh=00_AQWDSY6jTf4h7UIVA2axAXP9q4x6K1J6lhKoxN_O16DgCA&amp;oe=6B30BADC",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "‍♂️ ¡EL VUELO DEL ÁGUILA 2026: UNA AVENTURA QUE NO TE PUEDES PERDER ...",
-      "url": "https://www.facebook.com/alcaldiaciudadanadesanjuanbosco/videos/el-vuelo-del-%C3%A1guila-2026-una-aventura-que-no-te-puedes-perder-la-pasi%C3%B3n-por-el/2709997486137408/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/981398982_1792379181869388_5804723403422790477_n.jpg?_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=596eb7&amp;_nc_ohc=yVjynxQNfREQ7kNvwFVRBy1&amp;_nc_oc=AdpeCzN6VxNijc8Oa_2sjoffdQt3YmAMorUp178CA2nm8MoSWNckIeUnpJnGNKfdCZo&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.xx&amp;_nc_gid=Hb_Y18kaKXYfk95xV-Pqhg&amp;_nc_ss=7c389&amp;oh=00_AQWlSzH1Yvn2qvBgAz77TuSUW-otZLH_vDh0KyIjOCuaeQ&amp;oe=6B30B605",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Deportista 2026: estos son los ternados - - Noticias de San Cayetano",
-      "url": "https://caynet.com.ar/deportista-2026-estos-son-los-ternados/",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Alerta ambiental por una carrera en el Parque Nacional Lago Puelo - Economía Sustentable",
-      "url": "https://economiasustentable.com/noticias/lago-puelo-impulsa-una-carrera-en-un-area-protegida-y-hay-alerta-por-el-impacto-ambiental/",
-      "typeHint": "travesia",
-      "image": "https://resizer.iproimg.com/unsafe/1280x720/filters:format(webp)/economiasustentable.com/wp-content/uploads/2026/12/Comarca-Una-De-El-Desemboque-a-El-Turbio-carrera.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "¿Dónde disfrutas más? ¿Eres de asfalto, de montaña o de los que van cambiando según ...",
-      "url": "https://www.youtube.com/post/Ugkxyd0O9yQEygWL3cBcODwjlc3NCdIP5d6e",
-      "typeHint": "travesia",
-      "image": "https://yt3.ggpht.com/H4QvK2lQr2hv2QG_jZeVsS1jqZwYwsJE7vihA4k5N0tK7acS7MlstpYb3zubl_4xg0EpHs_weG7u1w=s1086-c-fcrop64=1,00002000ffffdfff-nd-v1?days_since_epoch=20809",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "ZAPATILLA RUNNING adidas RUNFALCON 6 ATR HOMBRE - Decimas",
-      "url": "https://www.decimas.com/es-es/zapatilla-running-adidas-runfalcon-hombre-adi7270003.html?color=860",
-      "typeHint": "travesia",
-      "image": "https://images.decimas.com/media/catalog/product/Z/A/ZAPATILLA_RUNNING_adidas_RUNFALCON_HOMBRE_ADI7270003-200-1_22122026174042.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Outdoor - Continental - Trail Running - Hombre | adidas MX",
-      "url": "https://www.adidas.mx/outdoor-continental-trail_running-hombre",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "El Centro Comercial Ferroviario atenderá hasta la medianoche por Navidad y Fin de Año",
-      "url": "https://www.lahora.com.ec/tungurahua/el-centro-comercial-ferroviario-atendera-hasta-la-medianoche-por-navidad-y-fin-de-ano-20261221-0054.html",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "DESAFÍO TRAIL RUNNING PARQUEMET: este domingo 20 de diciembre se realizó ... - Instagram",
-      "url": "https://www.instagram.com/reel/DhQTC73R84J/",
-      "typeHint": "travesia",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958152342_1102377579525206_2585743715640647669_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=9bP-VGSF3xoQ7kNvwFlvX0W&amp;_nc_oc=AdpwMEIzEKzgu2D2XmBecgbQn-prjLqoqSLnZGWj67AApEbB-uwtJTlxW7V4u-eCKJA&amp;_nc_zt=23&amp;_nc_ht=scontent-sea5-1.cdninstagram.com&amp;_nc_gid=6fXpsECJTj7R8axBMFY9DA&amp;_nc_ss=7c789&amp;_nc_ct=FQQlBhUKLDwVChUKAAAA&amp;oh=00_AQWjL5ahVNJjdabkPLtUHA7oqEVQy__tfrOnUL_xp-4hLQ&amp;oe=6B30C143",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Trail running HOKA: zapatillas, ropa y accesorios",
-      "url": "https://cl.hoka.com/collections/trail-running",
-      "typeHint": "travesia",
-      "image": "http://cl.hoka.com/cdn/shop/files/hoka-1080x1080.jpg?v=1797865219",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "ASICS Fujitrail Elite Chaqueta de Trail Running Mujer - Teal Tide",
-      "url": "https://www.misterrunning.com/es/asics-fujitrail-elite-chaqueta-de-trail-running-mujer-teal-tide-2012d481-300.html",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Wind Resistant - Outdoor - Trail Running - Negro | adidas MX",
-      "url": "https://www.adidas.mx/wind_resistant-outdoor-trail_running-negro",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "LA ÚLTIMA - TRAIL RUNNING URBAN - TONATICO - 2026 - YouTube",
-      "url": "https://www.youtube.com/watch?v=1jYIOfVqP9Q",
-      "typeHint": "travesia",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Qué llevar a una travesía de montaña por refugios: la lista - Trekking",
-      "url": "https://www.trekking.es/consejos/que-llevar-travesia-refugios/",
-      "typeHint": "festival",
-      "image": "https://www.trekking.es/wp-content/uploads/trekking-es-refugio-estos.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Se sorteó la Copa Argentina 2027: cuándo arranca y cruces - TyC Sports",
-      "url": "https://www.tycsports.com/copa-argentina/sorteo-copa-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775477.html",
-      "typeHint": "escalada",
-      "image": "https://media.tycsports.com/files/2026/12/22/1012975/asi-quedaron-todos-los-cruces-de-la-15a-edicion-de-la-copa-argentina_862x485.webp",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Copa Argentina 2027: Talleres de Escalada tendrá un viejo clásico ante Banfield y ... - InfoRegión",
-      "url": "https://www.inforegion.com.ar/2026/12/22/copa-argentina-2027-talleres-de-escalada-tendra-un-viejo-clasico-ante-banfield-y-temperley-enfrentara-a-union/",
-      "typeHint": "escalada",
-      "image": "https://www.inforegion.com.ar/wp-content/uploads/2024/12/copaargentina.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Talleres debutará en la Copa Argentina frente a Banfield - Solo Ascenso",
-      "url": "https://www.soloascenso.com.ar/notas/talleres-re/talleres-debutara-en-la-copa-argentina-frente-a-banfield/235333",
-      "typeHint": "escalada",
-      "image": "https://www.soloascenso.com.ar/Noticias/ntalleres.jpg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Copa Argentina 2027: así quedó el cuadro, con los cruces de 32vos de final confirmados ...",
-      "url": "https://laradiodelmercosur.com.ar/arg/1403/Copa-Argentina-2027-as-qued-el-cuadro-con-los-cruces-de-32vos-de-final-confirmados-tras-el-sorteo",
-      "typeHint": "escalada",
-      "image": null,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Banfield ante Talleres de Escalada, Lanús contra Olimpo y Temperley frente a Unión",
-      "url": "https://launion.com.ar/deportes/copa-argentina-banfield-talleres-escalada-lanus-contra-olimpo-y-temperley-frente-union-n5448589",
-      "typeHint": "escalada",
-      "image": "https://media.launion.com.ar/p/e06a41203cbd7469047adcb03a02bb6b/adjuntos/379/imagenes/100/150/0100150365/1200x675/smart/copa-argentina.jpeg",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Se sorteó la Copa Argentina 2027: se conocieron todos los cruces del torneo - DSports",
-      "url": "https://www.directvsports.com/amp/futbol/se-sorteo-la-copa-argentina-2027-se-conocieron-todos-los-cruces-del-torneo-20261222-0009.html",
-      "typeHint": "escalada",
-      "image": null,
       "date": "2026-12-22"
     }
   ]
