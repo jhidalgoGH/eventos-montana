@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:55:03.769Z",
+  "updatedAt": "2026-12-24T12:37:43.826Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -748,6 +748,17 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "TRAIL RACE EL FUERTE",
+      "startDate": "2027-02-14T07:00:00.0000000",
+      "endDate": "2027-02-14T10:01:00.0000000",
+      "locationName": "El Fuerte",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/16114/library/root/f023fec3-e505-4ba6-a6b4-9dfb1ae2ef33.jpeg",
+      "url": "https://web.rockthesport.com/en/event/trail-race-el-fuerte",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
       "name": "XVII Gegant de Pedra, Ondara, 9e. Circuit Trail Marina 26/27",
       "type": "carrera",
       "startDate": "2027-02-14T08:30:00",
@@ -1164,6 +1175,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "XII Segura Trail Elche de la Sierra",
+      "type": "carrera",
+      "startDate": "2027-02-28T09:30:00",
+      "endDate": "2027-02-28T15:00:00",
+      "locationName": "Albacete",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/dedd480c-0981-427f-9f05-d263c01fde08.jpeg",
+      "url": "https://web.rockthesport.com/es/event/xii-segura-trail-elche-de-la-sierra",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "2a Prova Copa Marxa Nòrdica FEMECV 2027, Ròtova",
       "type": "carrera",
       "startDate": "2027-02-28T10:00:00",
@@ -1535,6 +1558,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/12899633-9201-479c-a3fa-5e4ec463d4f8.png",
       "url": "https://web.rockthesport.com/es/event/vi-trail-la-regalina-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "X Letur Trail",
+      "type": "carrera",
+      "startDate": "2027-03-14T09:30:00",
+      "endDate": "2027-03-14T13:30:00",
+      "locationName": "Albacete",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/37490130-13fc-4de0-8422-ff97a9d90f41.jpeg",
+      "url": "https://web.rockthesport.com/es/event/x-letur-trail",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -2758,6 +2793,18 @@
       "sourceName": "Google Alerts"
     },
     {
+      "name": "IX Nerpio Juglans Trail",
+      "type": "carrera",
+      "startDate": "2027-06-06T09:30:00",
+      "endDate": "2027-06-06T13:30:00",
+      "locationName": "Albacete",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/cacb4849-2ff2-4bda-9149-9260a162fc0e.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ix-nerpio-juglans-trail",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Picos de Europa Travesera Integral",
       "type": "carrera",
       "startDate": "2027-06-12",
@@ -2968,6 +3015,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/4aa2ae14-a564-42c9-8c6b-95cb237eff48.png",
       "url": "https://web.rockthesport.com/es/event/marimurumendimarathon-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "II Ayna Amanece Trail",
+      "type": "carrera",
+      "startDate": "2027-07-10T21:00:00",
+      "endDate": null,
+      "locationName": "Albacete",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/cacb4849-2ff2-4bda-9149-9260a162fc0e.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ii-ayna-amanece-trail",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
