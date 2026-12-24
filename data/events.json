@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:01:12.672Z",
+  "updatedAt": "2026-12-24T05:55:03.769Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -2379,6 +2379,18 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "MONTSANT360 2027",
+      "type": "carrera",
+      "startDate": "2027-05-08T06:00:00",
+      "endDate": "2027-05-08T23:00:00",
+      "locationName": "Tarragona",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/14083/library/root/f78260ac-5840-469b-b7bb-acef85a57051.png",
+      "url": "https://web.rockthesport.com/es/event/montsant360-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Trail de Primavera, Confrides, CTM 26/27",
