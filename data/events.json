@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:37:43.826Z",
+  "updatedAt": "2026-12-24T17:35:47.290Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -1811,6 +1811,17 @@
       "url": "https://web.rockthesport.com/es/event/entre-cortijos-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Trail La Fragua 1ª Fecha 2027",
+      "startDate": "2027-04-03T09:45:00-03:00",
+      "endDate": null,
+      "locationName": "Fundo La Fragua, Ruta 68 km 47, Curacaví, Metropolitana, CL",
+      "image": "https://cdn.tumeta.cl/images/events/9b106387bf3b2ab48034efd8/cover_v1.webp",
+      "url": "https://tumeta.cl/events/trail-la-fragua-1-fecha-curacavi-2027",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "XI. Agoizko Mendi Lasterketa / Carrera de montaña de Aoiz",
