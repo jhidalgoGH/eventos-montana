@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:05:06.968Z",
+  "updatedAt": "2026-12-25T05:54:56.778Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -640,6 +640,17 @@
       "locationName": "30440 Moratalla, Murcia, España, Moratalla, MC, ES",
       "image": "https://www.intervals.icu/og_image_event.jpg",
       "url": "https://www.intervals.icu/events/14761/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Quijote Trail",
+      "startDate": "2027-02-07T00:00:00+01:00",
+      "endDate": "2027-02-08T00:00:00+01:00",
+      "locationName": "Puertollano, Ciudad Real, España",
+      "image": "https://www.clubrunning.es/cartel/quijote-trail-2027.jpg",
+      "url": "https://www.clubrunning.es/carrera.php?id=83012",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
