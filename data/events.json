@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:35:57.517Z",
+  "updatedAt": "2026-12-25T22:00:59.086Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -1507,6 +1507,17 @@
       "locationName": "Montellano (Sevilla), Andalucía, ES",
       "image": "https://images.unsplash.com/photo-1696964904681-7ae16f82ceef?auto=format&fit=crop&w=1600&q=80",
       "url": "https://www.vemaxsport.com/eventos/xix-cxm-fuera-de-pista-sierra-de-san-pablo-2027",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "V Carrera por Montaña de Valencia del Ventoso",
+      "startDate": "2027-03-14T00:00:00+01:00",
+      "endDate": "2027-03-15T00:00:00+01:00",
+      "locationName": "Valencia del Ventoso, Badajoz, España",
+      "image": "https://www.clubrunning.es/cartel/v-carrera-por-monta-a-de-valencia-del-ventoso-2027.jpg",
+      "url": "https://www.clubrunning.es/carrera/14-mar-2027/82960",
       "type": "carrera",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
