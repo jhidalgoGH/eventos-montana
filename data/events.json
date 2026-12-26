@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:00:59.086Z",
+  "updatedAt": "2026-12-26T05:54:57.481Z",
   "events": [
     {
       "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
@@ -1793,6 +1793,17 @@
       "locationName": "Rancho Anibal Ruffner, Oxapampa, Pasco",
       "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/06/carrera-oxatrail-2027.webp",
       "url": "https://www.running4peru.com/eventos/carrera-oxatrail/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Tipaume Trail Race 2da edicion",
+      "startDate": "2027-03-27T07:00:00-03:00",
+      "endDate": "2027-03-27T14:00:00-03:00",
+      "locationName": "Reserva Tipaume, Rengo, Libertador General Bernardo O'Higgins, CL",
+      "image": "https://cdn.welcu.com/uploads/public/images/flyers/aa8f74cb391cdf75154b784149f59489_square.png",
+      "url": "https://www.jaranax.com/evento/libertador-general-bernardo-ohiggins/tipaume-trail-race-2da-edicion-16739",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
