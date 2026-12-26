@@ -1,6 +1,20 @@
 {
   "mentions": [
     {
+      "title": "Bartek Ziemski, el hombre que ha descendido nueve ochomiles con esquís sin utilizar oxígeno",
+      "url": "https://www.desnivel.com/expediciones/bartek-ziemski-el-hombre-que-ha-descendido-nueve-ochomiles-con-esquis-sin-utilizar-oxigeno/",
+      "typeHint": "carrera",
+      "image": "https://www.desnivel.com/images/2026/05/ziemski-everest-2.jpg",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Ayrton Preciado será oficializado en Emelec una vez termine su contrato con Aucas",
+      "url": "https://www.eluniverso.com/deportes/campeonato-ecuatoriano/ayrton-preciado-jugaria-en-emelec-en-la-temporada-2027-llegaria-como-jugador-libre-nota/",
+      "typeHint": "escalada",
+      "image": "https://www.eluniverso.com/resizer/v2/QA5QYYKZEFDY5LB4Q5STP4L7AE.jpg?auth=e71f94bdd326d587cd95de8a9424e82c422985c59b77ef56a48ba82facdfb340&amp;width=553&amp;height=670&amp;quality=75&amp;smart=true",
+      "date": "2026-12-26"
+    },
+    {
       "title": "Running Team Cup 2027: 14 de marzo - Calendario de Carreras .AR",
       "url": "https://calendariodecarreras.ar/sur/carrera/running-team-cup/",
       "typeHint": "travesia",
@@ -684,20 +698,6 @@
       "url": "https://www.diariodenavarra.es/noticias/actualidad/nacional/2026/12/24/tuneles-oscuras-carreras-ocho-kilos-espalda-asi-entrena-entrar-greim-847067-28.html",
       "typeHint": "carrera",
       "image": "https://imagenes.diariodenavarra.es/files/og_thumbnail/uploads/2025/09/03/68c8464554456.jpeg",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "El Club Harman Trail Running participa en la III CxM Corrillón Trail de Júzcar - Diario Ronda",
-      "url": "https://www.diarioronda.es/2026/12/24/deportes/el-club-harman-trail-running-participa-en-la-iii-cxm-corrillon-trail-de-juzcar",
-      "typeHint": "carrera",
-      "image": "https://be.diarioronda.es/wp-content/uploads/2026/12/526ebea6-535a-4a8b-8e3b-f0c5e2c8c7e9.jpg",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Cómo elegir tus zapatillas de running según tu volumen semanal - Runnea",
-      "url": "https://www.runnea.com/articulos/running-news/como-elegir-zapatillas-running-segun-32856/",
-      "typeHint": "travesia",
-      "image": "https://static.runnea.com/images/202602/puma-magmax-nitro2-review-imanol-modulo-destacado-1200x675x80xX.jpg?1",
       "date": "2026-12-24"
     }
   ]
