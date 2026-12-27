@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-26T21:00:26.313Z",
+  "updatedAt": "2026-12-27T05:54:57.887Z",
   "events": [
-    {
-      "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
-      "type": "carrera",
-      "startDate": "2026-12-26T10:00:00",
-      "endDate": null,
-      "locationName": "Soria",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1576/library/root/bc98a8c8-6148-4b1c-9f85-997de908e1e5.png",
-      "url": "https://web.rockthesport.com/es/event/san-silvestre-trail-agreda-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "ARANTZAZUKO SANSILBESTRAIL 2026",
-      "type": "carrera",
-      "startDate": "2026-12-26T16:00:00",
-      "endDate": null,
-      "locationName": "Bizkaia",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/4d22a85c-a8fb-41ab-8b5d-673ccf552020.jpeg",
-      "url": "https://web.rockthesport.com/es/event/arantzazuko-sansilbestrail-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
     {
       "name": "Trout Mountain Trail 2026",
       "startDate": "2026-12-27T08:30:00-05:00",
