@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:54:49.546Z",
+  "updatedAt": "2026-12-28T14:33:27.207Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -1025,6 +1025,17 @@
       "locationName": "Patones, Madrid, ES",
       "image": "https://carreraspopulares.com/biblioteca/iconos_servicio/W95924hP4PhJeMQPnYlgqnkG0GHN4bOCQnAsvNXH.png",
       "url": "https://pueblus.com/eventos/xi-carrera-de-montana-reino-de-patones-patones",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Trail Barranqueras 2027",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "locationName": "Toro, ES",
+      "image": "https://static.wixstatic.com/media/c0ba18_32e8a64318e14f3fa9284854049cafff~mv2.jpg/v1/fill/w_1200,h_675,al_c,q_85/Trail%20gen%C3%A9rica%203.jpg",
+      "url": "https://www.turunner.com/carreras/trail-barranqueras",
       "type": "carrera",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
