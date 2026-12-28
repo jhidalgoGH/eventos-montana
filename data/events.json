@@ -1,65 +1,6 @@
 {
-  "updatedAt": "2026-12-27T21:30:46.346Z",
+  "updatedAt": "2026-12-28T05:54:49.546Z",
   "events": [
-    {
-      "name": "Trout Mountain Trail 2026",
-      "startDate": "2026-12-27T08:30:00-05:00",
-      "endDate": "2026-12-27T08:30:00-05:00",
-      "locationName": "Plaza de Armas de Canta, Perú",
-      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/09/trout-mountain-trail-2026.webp",
-      "url": "https://www.running4peru.com/eventos/trout-mountain-trail/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "Gran Canaria O-Meeting (GCOM 2026)",
-      "type": "otro",
-      "startDate": "2026-12-27T10:00:00",
-      "endDate": "2026-12-31T17:00:00",
-      "locationName": "Palmas (Las)",
-      "country": "España",
-      "url": "https://web.rockthesport.com/es/event/gcom2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/10211/library/root/9e10fc5b-cacf-4260-9144-30f39a3efac0.png"
-    },
-    {
-      "name": "SAN SILVESTRE TRAIL ÁGREDA 2026",
-      "type": "carrera",
-      "startDate": "2026-12-27T10:00:00",
-      "endDate": null,
-      "locationName": "Soria",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1576/library/root/ded6202b-b26c-4cd3-b116-2c92bdda74e5.jpeg",
-      "url": "https://web.rockthesport.com/es/event/san-silvestre-trail-agreda-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "SAN SILVESTRE TRAIL MIERES DEL CAMINO 2026",
-      "type": "carrera",
-      "startDate": "2026-12-27T11:00:00",
-      "endDate": null,
-      "locationName": "Asturias",
-      "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/80088473-9658-457a-a4fe-1a2d4a842171.jpeg",
-      "url": "https://web.rockthesport.com/es/event/san-silvestre-trail-mieres-del-camino-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
-    {
-      "name": "SANT SILVESTRE LES BORGES DEL CAMP 2026",
-      "type": "carrera",
-      "startDate": "2026-12-27T11:00:00",
-      "endDate": null,
-      "locationName": "Tarragona",
-      "country": "España",
-      "image": null,
-      "url": "https://web.rockthesport.com/es/event/sant-silvestre-les-borges-del-camp-2026",
-      "source": "rockthesport",
-      "sourceName": "Rockthesport"
-    },
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
       "startDate": "2026-12-31T10:00:00+01:00",
