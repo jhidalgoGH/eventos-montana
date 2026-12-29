@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:35:56.368Z",
+  "updatedAt": "2026-12-29T01:11:36.645Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -76,6 +76,17 @@
       "locationName": "Río Claro, Río Claro, Talca, Región del Maule, Chile",
       "image": "https://www.corredorpromedio.com/wp-content/uploads/2026/11/tr_rio_claro.jpg",
       "url": "https://www.corredorpromedio.com/evento/trail-running-rio-claro/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "TRAIL RUNNING DE LA FABADA",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "locationName": "Calle de la Estación,, Miraflores de la Sierra, Miraflores de la Sierra, Comunidad de Madrid, ES",
+      "image": "https://runedia.mundodeportivo.com/og/carrera/202711568.jpg?v=df5f6ea33586",
+      "url": "https://runedia.mundodeportivo.com/carrera/trail-running-de-la-fabada/",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
@@ -1214,6 +1225,17 @@
       "url": "https://itra.run/Races/RaceDetails/IV.ATOM.ISASA.TRAIL.XTREM.Maratón.44.5.km/2027/121154",
       "source": "itra",
       "sourceName": "ITRA"
+    },
+    {
+      "name": "Nena | Mountain Open Air Klausberg (Festival de montaña al aire libre en el Klausberg)",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "locationName": "Valle Aurina, Trentino-Alto Adige, IT",
+      "image": "https://gestoresagre.fsn1.your-objectstorage.com/portal/events/nena-mountain-open-air-klausberg-bb4d81a8977644fd.webp",
+      "url": "https://sagr.it/es/trentino-alto-adigio/tirol-del-sur/eventos/nena-mountain-open-air-klausberg",
+      "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Merrell Andes Mountain SKYRACE",
