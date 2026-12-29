@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:43:11.964Z",
+  "updatedAt": "2026-12-29T17:35:48.392Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -203,6 +203,17 @@
       "locationName": "Contulmo, Región del Biobío, Contulmo, Región del Biobío, CL",
       "image": "https://andestrail.cl/ilustraciones/246-1-er-trail-running-de-bomberos-de-contulmo.jpg",
       "url": "https://andestrail.cl/carreras/1-er-trail-running-de-bomberos-de-contulmo/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Segunda Fecha Campeonato Perú Trail Series 2026/2027 &#8211; «Calango Infernal»",
+      "startDate": "2027-01-17T05:00:00-05:00",
+      "endDate": "2027-01-17T05:00:00-05:00",
+      "locationName": "Cañete, Lima",
+      "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/12/segunda-fecha-campeonato-peru-trail-series-2026-2027-calango-infernal.webp",
+      "url": "https://www.running4peru.com/eventos/segunda-fecha-peru-trail-series/",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
@@ -663,6 +674,17 @@
       "url": "https://web.rockthesport.com/es/event/1a-prova-copa-marxa-nordica-femecv-2027-algorfa",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Campionat de Catalunya d'Escalada en Bloc 2027",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "locationName": "Pavelló Olímpic Municipal, Reus, ES",
+      "image": "https://img.planomato.com/planimage1/foto_escalada_20261229_104714.jpg",
+      "url": "https://www.planomato.com/es/reus/p/campionat-catalunya-escalada-bloc-2027",
+      "type": "escalada",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
     },
     {
       "name": "Copa de MN FEMECV 2027",
