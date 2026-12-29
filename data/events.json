@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:35:48.392Z",
+  "updatedAt": "2026-12-29T22:46:07.756Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -1623,6 +1623,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/71bc2655-1be1-4f44-b472-54ec7ce99d0d_custom1.png",
       "url": "https://web.rockthesport.com/es/event/xv-mimamuca-carricola-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "LESAKAKO MENDI LASTERKETA 2027",
+      "type": "carrera",
+      "startDate": "2027-03-14T10:00:00",
+      "endDate": null,
+      "locationName": "Navarra",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/lesakako-mendi-lasterketa-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
