@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:54:46.927Z",
+  "updatedAt": "2026-12-29T13:43:11.964Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -346,6 +346,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/6bf2c5b2-a2e2-4e17-a895-53a3085f3806.jpg",
       "url": "https://web.rockthesport.com/es/event/13-garin-mendi-lasterketa-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "PREINSCRIPCION TP60 2027",
+      "type": "carrera",
+      "startDate": "2027-01-25T19:30:00",
+      "endDate": null,
+      "locationName": "Madrid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/decaadb9-cc02-4ce7-85bd-5ce05bb14d28.png",
+      "url": "https://web.rockthesport.com/es/event/preinscripcion-tp60-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1449,6 +1461,18 @@
       "type": "carrera",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "CABRALES VERTICAL 2027",
+      "type": "carrera",
+      "startDate": "2027-03-13T11:00:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/df4d1fd2-e9db-4ba8-a0aa-02980af5791f_custom1.jpeg",
+      "url": "https://web.rockthesport.com/es/event/cabrales-vertical-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "XIX CxM Fuera de Pista Sierra de San Pablo 2027",
@@ -3160,6 +3184,30 @@
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
+    },
+    {
+      "name": "GTP 2027",
+      "type": "carrera",
+      "startDate": "2027-10-09T00:00:00",
+      "endDate": null,
+      "locationName": "Madrid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/c744e00f-1146-4da0-a1c9-225415b21a26.png",
+      "url": "https://web.rockthesport.com/es/event/gtp-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "TP60 2027",
+      "type": "carrera",
+      "startDate": "2027-10-10T07:30:00",
+      "endDate": null,
+      "locationName": "Madrid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/caeb5531-385d-48d1-bc2c-1013cb982afc.png",
+      "url": "https://web.rockthesport.com/es/event/tp60-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
     },
     {
       "name": "Campionat Autonòmic Individual i per Clubs FEMECV 2027, Elx",
