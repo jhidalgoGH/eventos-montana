@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:58:09.257Z",
+  "updatedAt": "2026-12-30T17:36:08.079Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -2817,6 +2817,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/11432/library/root/2e422884-9846-4f05-965e-32dd2a9d4f33.png",
       "url": "https://web.rockthesport.com/es/event/ii-etxtrail",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Ubidestroi Trail 2027",
+      "type": "carrera",
+      "startDate": "2027-05-29T09:00:00",
+      "endDate": null,
+      "locationName": null,
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/19b281d7-aff9-4e86-a1a7-73135cbae6c6.jpeg",
+      "url": "https://web.rockthesport.com/es/event/ubidestroi-trail-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
