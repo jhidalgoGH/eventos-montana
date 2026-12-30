@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:54:56.243Z",
+  "updatedAt": "2026-12-30T12:58:09.257Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -66,6 +66,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/68d7df1d-5520-47a7-a335-2f0a2b2cd152.jpg",
       "url": "https://web.rockthesport.com/es/event/xiv-trail-zoquetes",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "Rocódromo Álvaro Paredes Izquierdo-Semana 04/01 al 09/01",
+      "type": "escalada",
+      "startDate": "2027-01-09T19:30:00",
+      "endDate": "2027-01-09T22:00:00",
+      "locationName": "Valladolid",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1294/library/root/675fc392-2d41-478a-961d-10c1a846779a.jpg",
+      "url": "https://web.rockthesport.com/es/event/rocodromo-alvaro-paredes-izquierdo-semana-0401-al-0901",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
@@ -1876,6 +1888,18 @@
       "sourceName": "Rockthesport"
     },
     {
+      "name": "AKELARRE ML 2027",
+      "type": "carrera",
+      "startDate": "2027-04-03T08:00:00",
+      "endDate": null,
+      "locationName": "Gipuzkoa",
+      "country": "España",
+      "image": null,
+      "url": "https://web.rockthesport.com/es/event/akelarre-ml-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
       "name": "Trail La Fragua 1ª Fecha 2027",
       "startDate": "2027-04-03T09:45:00-03:00",
       "endDate": null,
@@ -3065,6 +3089,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/f8bfa499-b223-4069-9e1c-95f756b951d7.jpeg",
       "url": "https://web.rockthesport.com/es/event/ultra-trail-torla-ordesa-2027",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "UTDS EDP DESAFIO SOMIEDO 2027",
+      "type": "carrera",
+      "startDate": "2027-07-03T06:15:00",
+      "endDate": null,
+      "locationName": "Asturias",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/10135/library/root/f519af17-49f1-41f6-9cb8-6038e805875c.png",
+      "url": "https://web.rockthesport.com/es/event/utds-edp-desafio-somiedo-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
