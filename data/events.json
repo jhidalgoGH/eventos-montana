@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:46:07.756Z",
+  "updatedAt": "2026-12-30T05:54:56.243Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -1801,6 +1801,17 @@
       "locationName": "Rancho Anibal Ruffner, Oxapampa, Pasco",
       "image": "https://scontentr4p-d772.kxcdn.com/wp-content/uploads/2026/06/carrera-oxatrail-2027.webp",
       "url": "https://www.running4peru.com/eventos/carrera-oxatrail/",
+      "type": "travesia",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "15K Trail Running NLD 2027",
+      "startDate": "2027-03-27",
+      "endDate": null,
+      "locationName": "Nuevo Laredo, Tamaulipas, MX",
+      "image": "https://www.tritour.org/medios/d8c64b98b400fe974fa26fba.webp",
+      "url": "https://www.tritour.org/eventos/15k-trail-running-nld-2027",
       "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
