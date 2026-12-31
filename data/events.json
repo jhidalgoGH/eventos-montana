@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:35:51.865Z",
+  "updatedAt": "2026-12-31T22:44:38.462Z",
   "events": [
     {
       "name": "VI SAN SILVESTRAIL VILLA DE FINES",
@@ -1894,7 +1894,7 @@
       "endDate": null,
       "locationName": "Gipuzkoa",
       "country": "España",
-      "image": null,
+      "image": "https://rtsfiles.blob.core.windows.net/manager/16250/library/root/8e0130c6-d696-4dbb-ad7f-a007d0ded855.png",
       "url": "https://web.rockthesport.com/es/event/akelarre-ml-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
