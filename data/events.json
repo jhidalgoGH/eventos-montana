@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:54:50.055Z",
+  "updatedAt": "2027-01-01T13:48:08.829Z",
   "events": [
     {
       "name": "VI Circuito BrinkSport",
@@ -1884,7 +1884,7 @@
       "endDate": null,
       "locationName": "Navarra",
       "country": "España",
-      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/d4d4d916-a412-48a9-b187-fe0e776e0771_custom3.jpg",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/75df372a-61c5-4f5c-ba64-2a6dfa1a2cf2.jpg",
       "url": "https://web.rockthesport.com/es/event/xi-agoizko-mendi-lasterketa-carrera-de-montana-de-aoiz",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
@@ -2281,6 +2281,18 @@
       "country": "España",
       "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/87ae81cd-0a45-4e4d-a2a4-ab6f3e300474.jpeg",
       "url": "https://web.rockthesport.com/es/event/xiii-trail-requena-el-rebollar",
+      "source": "rockthesport",
+      "sourceName": "Rockthesport"
+    },
+    {
+      "name": "X GRAN FONS PENYES ALBES, MONTITXELVO - 2027",
+      "type": "carrera",
+      "startDate": "2027-04-18T09:00:00",
+      "endDate": null,
+      "locationName": "Valencia/València",
+      "country": "España",
+      "image": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/c622ea8e-2f12-4032-a00c-54b80d7e3904.jpeg",
+      "url": "https://web.rockthesport.com/es/event/x-gran-fons-penyes-albes-montitxelvo-2027",
       "source": "rockthesport",
       "sourceName": "Rockthesport"
     },
