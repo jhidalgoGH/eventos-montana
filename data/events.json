@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:48:08.829Z",
+  "updatedAt": "2027-01-01T17:35:28.222Z",
   "events": [
     {
       "name": "VI Circuito BrinkSport",
@@ -489,6 +489,17 @@
       "image": "https://www.dorsal.pro/api/og?title=CxM+Los+Molinos+del+Ciudadeja+14+km+2027&amp;subtitle=Las+Navas+de+la+Concepci%C3%B3n+%C2%B7+14+km+%C2%B7+Dorsal+Pro",
       "url": "https://www.dorsal.pro/carreras/las-navas-de-la-concepcion/cxm-los-molinos-del-ciudadeja-14-km",
       "type": "carrera",
+      "source": "google-alerts",
+      "sourceName": "Google Alerts"
+    },
+    {
+      "name": "Ultra Primavera 2027",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-06",
+      "locationName": "Primavera Pic-nic RC Club Jalisco, acceso por Prolongación Mariano Otero, Zona metropolitana de Guadalajara, Jalisco, MX",
+      "image": "https://www.ultrailmexicoseries.com/wp-content/uploads/2023/07/CORREDORA-ULTRA-PRIMAVERA.jpg",
+      "url": "https://runningtv.la/carreras/utms-ultra-primavera-2027",
+      "type": "travesia",
       "source": "google-alerts",
       "sourceName": "Google Alerts"
     },
