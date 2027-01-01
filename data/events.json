@@ -1,39 +1,6 @@
 {
-  "updatedAt": "2026-12-31T22:44:38.462Z",
+  "updatedAt": "2027-01-01T05:54:50.055Z",
   "events": [
-    {
-      "name": "VI SAN SILVESTRAIL VILLA DE FINES",
-      "startDate": "2026-12-31T10:00:00+01:00",
-      "endDate": null,
-      "locationName": "Plaza del Ayuntamiento, ES",
-      "image": "https://inscrik.com/media/banners/WhatsApp_Image_2026-10-05_at_13.53.33_1.jpg",
-      "url": "https://www.cruzandolameta.es/pruebas/vi-san-silvestrail-villa-de-fines/",
-      "type": "travesia",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "⛰️AÑO NUEVO - MONTSERRAT 360 – Travesía 2 días/1 noche - Trek 2D/1N | senderismo",
-      "startDate": "2026-12-31T14:00:00+01:00",
-      "endDate": "2027-01-01T19:00:00+01:00",
-      "locationName": "Sant Andreu Arenal, Barcelona, CT, ES",
-      "image": "https://evenitto.com/api/listings/ano-nuevo-montserrat-360-travesia-2-dias-1-noche-trek-2d-1n-senderismo-1b4fe511/image.avif?v=dd0da49649958e7c",
-      "url": "https://evenitto.com/es/es/new-years-eve/events/ano-nuevo-montserrat-360-travesia-2-dias-1-noche-trek-2d-1n-senderismo-1b4fe511",
-      "type": "festival",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
-    {
-      "name": "BBK Mendifilm",
-      "startDate": "2026-12-4",
-      "endDate": "2026-12-13",
-      "locationName": "Bilbao",
-      "image": "https://verybilbao.b-cdn.net/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-17-a-las-10.31.11.png",
-      "url": "https://verybilbao.com/planes/bbk-mendifilm-2/",
-      "type": "carrera",
-      "source": "google-alerts",
-      "sourceName": "Google Alerts"
-    },
     {
       "name": "VI Circuito BrinkSport",
       "type": "carrera",
